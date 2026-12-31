@@ -1,0 +1,42 @@
+name: Checks
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/test_discover.py
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: The pages are up to date
+        run: |
+          python3 tools/build_site.py
+          git add -A
+          git diff --cached --exit-code || (echo "Run tools/build_site.py and commit the result" && exit 1)
+      - name: Drive the pages
+        run: |
+          npm install --prefix "$RUNNER_TEMP/t" jsdom --silent
+          NODE_PATH="$RUNNER_TEMP/t/node_modules" node tools/test_site.js
+  links:
+    if: github.event_name != 'push' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/check_links.py --skill

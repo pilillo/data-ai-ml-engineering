@@ -1,0 +1,310 @@
+{
+  "owner": "pilillo",
+  "pages": "https://pilillo.github.io/",
+  "site": "https://pilillo.github.io/data-ai-ml-engineering/",
+  "repo": "https://github.com/pilillo/data-ai-ml-engineering",
+  "skill_repo": "pilillo/sprint-trainer",
+  "topics": ["Data Engineering", "Streaming", "Machine Learning", "LLMs & GenAI", "Agents", "Cloud", "Governance & Security"],
+  "roles": ["Data Engineer", "ML Engineer", "AI Engineer", "AI Governance"],
+  "levels": ["Beginner", "Intermediate", "Advanced"],
+  "types": ["Certification", "Skill", "Hands-on"],
+  "collections": [
+    {
+      "id": "databricks",
+      "short": "Databricks",
+      "title": "Databricks certifications",
+      "repos": ["db-data-ai-certs"],
+      "defaults": {
+        "vendor": "Databricks",
+        "type": "Certification"
+      },
+      "courses": {
+        "db-data-ai-certs/courses/data-engineer-associate": {
+          "id": "data-engineer-associate",
+          "title": "Data Engineer Associate",
+          "summary": "Load, transform and schedule data on Databricks: Auto Loader, Delta Lake, Unity Catalog and Lakeflow Jobs.",
+          "level": "Beginner",
+          "topics": ["Data Engineering"],
+          "roles": ["Data Engineer"]
+        },
+        "db-data-ai-certs/courses/data-engineer-professional": {
+          "id": "data-engineer-professional",
+          "title": "Data Engineer Professional",
+          "summary": "Production pipelines: bundles, streaming, change data capture, monitoring and cost.",
+          "level": "Advanced",
+          "topics": ["Data Engineering", "Streaming"],
+          "roles": ["Data Engineer"]
+        },
+        "db-data-ai-certs/courses/spark-developer-associate": {
+          "id": "spark-developer-associate",
+          "title": "Spark Developer Associate",
+          "summary": "How Spark runs your code, the DataFrame API, Spark SQL, tuning and Structured Streaming.",
+          "level": "Intermediate",
+          "topics": ["Data Engineering", "Streaming"],
+          "roles": ["Data Engineer"]
+        },
+        "db-data-ai-certs/courses/machine-learning-associate": {
+          "id": "machine-learning-associate",
+          "title": "Machine Learning Associate",
+          "summary": "Feature engineering, MLflow tracking, model development and deployment on Databricks.",
+          "level": "Intermediate",
+          "topics": ["Machine Learning"],
+          "roles": ["ML Engineer"]
+        },
+        "db-data-ai-certs/courses/machine-learning-professional": {
+          "id": "machine-learning-professional",
+          "title": "Machine Learning Professional",
+          "summary": "Spark ML, distributed tuning, MLOps and model serving at scale.",
+          "level": "Advanced",
+          "topics": ["Machine Learning"],
+          "roles": ["ML Engineer"]
+        },
+        "db-data-ai-certs/courses/genai-engineer-associate": {
+          "id": "genai-engineer-associate",
+          "title": "Generative AI Engineer Associate",
+          "summary": "Design, build, deploy and evaluate RAG and agent applications.",
+          "level": "Intermediate",
+          "topics": ["LLMs & GenAI", "Agents"],
+          "roles": ["AI Engineer"]
+        },
+        "db-data-ai-certs/courses/context-engineer-associate": {
+          "id": "context-engineer-associate",
+          "title": "Context Engineer Associate",
+          "summary": "What goes in the context window: instructions, retrieval, memory and tools for agents.",
+          "level": "Intermediate",
+          "topics": ["LLMs & GenAI", "Agents"],
+          "roles": ["AI Engineer"]
+        }
+      }
+    },
+    {
+      "id": "aws",
+      "short": "AWS",
+      "title": "AWS certifications",
+      "repos": ["aws-cert"],
+      "defaults": {
+        "vendor": "AWS",
+        "type": "Certification",
+        "topics": ["Cloud"]
+      },
+      "courses": {
+        "aws-cert/solution-architect": {
+          "id": "solution-architect",
+          "title": "Solutions Architect – Associate",
+          "summary": "Choose and combine AWS services into secure, resilient, fast and affordable architectures. Written for AWS beginners.",
+          "code": "SAA-C03",
+          "level": "Beginner",
+          "roles": ["Data Engineer"]
+        },
+        "aws-cert/machine-learning-engineer": {
+          "id": "machine-learning-engineer",
+          "title": "Machine Learning Engineer – Associate",
+          "summary": "Prepare data, train and tune models, and run ML and foundation-model workloads on AWS.",
+          "code": "MLA-C02",
+          "level": "Intermediate",
+          "topics": ["Machine Learning", "Cloud"],
+          "roles": ["ML Engineer"]
+        }
+      }
+    },
+    {
+      "id": "governance",
+      "short": "Governance",
+      "title": "AI governance and security certifications",
+      "repos": ["governance-certs"],
+      "defaults": {
+        "vendor": "Multiple",
+        "type": "Certification",
+        "topics": ["Governance & Security"],
+        "roles": ["AI Governance"]
+      },
+      "courses": {
+        "governance-certs/ai-act/trainer": {
+          "id": "ai-act",
+          "title": "EU AI Act",
+          "summary": "The EU AI Act and AI governance in one course that prepares for four certifications.",
+          "level": "Beginner"
+        },
+        "governance-certs/ai-security/trainer": {
+          "id": "ai-security",
+          "title": "AI security",
+          "summary": "Threats to AI systems and the controls that stop them, for four certifications.",
+          "level": "Intermediate",
+          "roles": ["AI Governance", "AI Engineer"]
+        }
+      }
+    },
+    {
+      "id": "kafka",
+      "short": "Kafka",
+      "title": "Apache Kafka",
+      "repos": ["ccdak-sprint-trainer"],
+      "declared": [
+        {
+          "id": "ccdak",
+          "title": "Apache Kafka Developer",
+          "summary": "Producers, consumers, Streams, Connect and Schema Registry for the Confluent Certified Developer exam.",
+          "code": "CCDAK",
+          "type": "Certification",
+          "level": "Intermediate",
+          "vendor": "Confluent",
+          "topics": ["Streaming", "Data Engineering"],
+          "roles": ["Data Engineer"],
+          "repo": "ccdak-sprint-trainer",
+          "url": "https://pilillo.github.io/ccdak-sprint-trainer/",
+          "questions": 362,
+          "exams": [
+            {"name": "CCDAK", "questions": 60, "minutes": 90}
+          ],
+          "storage_key": "ccdak-trainer-v1",
+          "lessons_index": "lessons/index.json",
+          "domains": {
+            "fund": {"name": "Kafka fundamentals", "weight": 23},
+            "dev": {"name": "Application development", "weight": 28},
+            "con": {"name": "Kafka Connect", "weight": 15},
+            "str": {"name": "Kafka Streams", "weight": 12},
+            "test": {"name": "Application testing", "weight": 8},
+            "obs": {"name": "Observability", "weight": 13}
+          }
+        }
+      ]
+    },
+    {
+      "id": "pytorch",
+      "short": "PyTorch",
+      "title": "PyTorch",
+      "repos": ["pytorch-sprint-trainer", "pytorch-starter"],
+      "courses": {
+        "pytorch-sprint-trainer": {
+          "id": "pytorch",
+          "title": "PyTorch",
+          "summary": "From tensors to tabular data, evaluation, LLM fine-tuning and serving, in short lessons and sprints.",
+          "type": "Skill",
+          "level": "Beginner",
+          "vendor": "Open source",
+          "topics": ["Machine Learning", "LLMs & GenAI"],
+          "roles": ["ML Engineer", "AI Engineer"]
+        }
+      },
+      "declared": [
+        {
+          "id": "pytorch-starter",
+          "title": "PyTorch Starter",
+          "summary": "A pocket course of 18 short chapters with scripts you can run, or open as notebooks.",
+          "type": "Hands-on",
+          "level": "Beginner",
+          "vendor": "Open source",
+          "topics": ["Machine Learning"],
+          "roles": ["ML Engineer", "AI Engineer"],
+          "repo": "pytorch-starter",
+          "url": "https://github.com/pilillo/pytorch-starter",
+          "facts": "18 chapters with code",
+          "contents": {
+            "name": "Chapters",
+            "items": ["Setup", "Tensors", "Autograd", "nn.Module", "Data", "Training loop", "Vision", "Transformers from scratch", "Performance", "Distributed", "Hugging Face", "LLM fine-tuning", "Deployment", "Debugging", "LLM serving", "Tabular & time series", "Evaluation & metrics", "Making training work"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "short": "LLM tuning",
+      "title": "LLM fine-tuning",
+      "repos": ["llm-tuning-playground"],
+      "courses": {
+        "llm-tuning-playground/trainer": {
+          "id": "llm-fine-tuning",
+          "title": "LLM fine-tuning",
+          "summary": "SFT, DPO and GRPO with LoRA and QLoRA: which method to use, how to run it and how to evaluate it.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI"],
+          "roles": ["AI Engineer"],
+          "url": "https://pilillo.github.io/llm-tuning-playground/"
+        }
+      },
+      "declared": [
+        {
+          "id": "playground",
+          "title": "LLM Tuning Playground",
+          "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
+          "type": "Hands-on",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI"],
+          "roles": ["AI Engineer"],
+          "repo": "llm-tuning-playground",
+          "url": "https://github.com/pilillo/llm-tuning-playground",
+          "facts": "Code and configs",
+          "contents": {
+            "name": "What you run",
+            "items": ["Preview the training data", "Supervised fine-tuning (SFT)", "Preference tuning (DPO)", "RL with verifiable rewards (GRPO)", "Evaluate before and after", "Chat with the tuned model", "Merge LoRA into a standalone model"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "agents",
+      "short": "Agents",
+      "title": "LLM agents",
+      "repos": ["agentic-tutorial"],
+      "declared": [
+        {
+          "id": "book",
+          "title": "Build LLM agents: the book",
+          "summary": "Build one pipeline with PydanticAI, LangGraph and Flink Agents, on a local model with no API key.",
+          "type": "Hands-on",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents", "Streaming"],
+          "roles": ["AI Engineer"],
+          "repo": "agentic-tutorial",
+          "url": "https://pilillo.github.io/agentic-tutorial/",
+          "facts": "3 tracks with code",
+          "contents": {
+            "name": "Tracks",
+            "items": ["PydanticAI: agents inside a service", "LangGraph: checkpointed workflows", "Flink Agents: agents on a stream"]
+          }
+        },
+        {
+          "id": "agents",
+          "title": "Agents sprint trainer",
+          "summary": "Practice questions on every part of the agents book, each linked to the chapter it comes from.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents"],
+          "roles": ["AI Engineer"],
+          "repo": "agentic-tutorial",
+          "url": "https://pilillo.github.io/agentic-tutorial/trainer/",
+          "path": "trainer",
+          "exams": [
+            {"name": "Mixed exam", "questions": 60, "minutes": 90}
+          ],
+          "storage_key": "agents-trainer-v1",
+          "question_files": "trainer/questions/*.json",
+          "question_order": ["loop", "context", "when", "control", "multi", "deploy", "state", "pydantic-ai", "langgraph", "flink-agents", "memory", "security", "change", "operations", "evaluation", "landscape"]
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "role": "Data Engineer",
+      "steps": ["databricks/data-engineer-associate", "databricks/spark-developer-associate", "kafka/ccdak", "databricks/data-engineer-professional"]
+    },
+    {
+      "role": "ML Engineer",
+      "steps": ["pytorch/pytorch-starter", "pytorch/pytorch", "databricks/machine-learning-associate", "aws/machine-learning-engineer", "databricks/machine-learning-professional"]
+    },
+    {
+      "role": "AI Engineer",
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "agents/book", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+    },
+    {
+      "role": "AI Governance",
+      "steps": ["governance/ai-act", "governance/ai-security"]
+    }
+  ]
+}

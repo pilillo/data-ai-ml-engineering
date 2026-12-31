@@ -1,0 +1,39 @@
+name: Refresh catalogue
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Look inside the course repositories
+        run: python3 tools/discover.py --report "$RUNNER_TEMP/report.md"
+      - name: Rebuild and test
+        run: |
+          python3 tools/build_site.py
+          npm install --prefix "$RUNNER_TEMP/t" jsdom --silent
+          NODE_PATH="$RUNNER_TEMP/t/node_modules" node tools/test_site.js
+      - name: Open a pull request if something changed
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B refresh-catalogue
+          git commit -m "Refresh the course catalogue"
+          git push --force origin refresh-catalogue
+          gh pr view refresh-catalogue --json state --jq .state 2>/dev/null | grep -q OPEN \
+            && gh pr edit refresh-catalogue --body-file "$RUNNER_TEMP/report.md" \
+            || gh pr create --head refresh-catalogue --title "Refresh the course catalogue" --body-file "$RUNNER_TEMP/report.md"

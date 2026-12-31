@@ -1,0 +1,62 @@
+/* Shared look, matching the trainers: white / night, black ink, safety yellow only on what you act on. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#f0f0ec);--mute:light-dark(#585854,#a8a8a2);--plane:light-dark(#efefec,#2a2a28);--line:light-dark(#c2c2bd,#3d3d3a);--card:light-dark(#fff,#222221);--y:#ffe600}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;min-height:64px;padding-top:8px;padding-bottom:8px}
+.brand{font-weight:800;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:20px}
+.top nav a{text-decoration:none;padding:8px 0}.top nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.08;letter-spacing:-.02em;font-weight:800;margin:28px 0 12px;text-wrap:balance}
+h2{font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-.01em;margin:0}
+h3{font-size:18px;line-height:1.25;font-weight:600;margin:0}
+.lead{color:var(--mute);max-width:62ch;margin:0;font-size:18px}
+.mute{color:var(--mute)}
+.find{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:24px 0 0}
+.find input,.find select{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);border-radius:5px;min-height:48px;padding:0 12px;width:100%}
+.find input{grid-column:1/-1;min-height:56px;font-size:18px}
+.find input::placeholder{color:var(--mute);opacity:1}
+.find select.on{box-shadow:inset 0 -4px 0 var(--y)}
+section{margin-top:48px}
+.head{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(272px,calc((100% - 54px)/4 - 1px));gap:18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:0 4px;padding:4px 4px 12px;margin:0 -4px}
+.shelf>*{scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--ink);border-radius:6px;padding:18px}
+.card:hover{box-shadow:inset 0 5px 0 var(--y)}
+.card h3 a{text-decoration:none}.card h3 a::after{content:"";position:absolute;inset:0;border-radius:6px}
+.card h3 a:focus-visible{outline:none}.card:has(h3 a:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.from{font-size:14px;color:var(--mute);margin:0 0 6px;display:flex;justify-content:space-between;gap:8px}
+.card p.sum{margin:8px 0 12px;color:var(--mute);font-size:15px}
+.nums{font-size:14px;margin:auto 0 14px;font-variant-numeric:tabular-nums}
+.hit{font-size:14px;margin:0 0 12px;padding-left:10px;border-left:3px solid var(--y)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.btn{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--y);color:#111;border:1.5px solid var(--ink);border-radius:5px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.btn.plain{background:transparent;color:var(--ink)}
+.tag{font-size:14px;color:var(--mute)}
+.meter{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.meter div{height:100%;background:var(--ink)}
+.cont{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.cont>div{background:var(--plane);border-radius:6px;padding:16px 18px;display:grid;gap:10px}
+.cols{list-style:none;padding:0;margin:0;border-top:1.5px solid var(--ink)}
+.cols a{display:grid;grid-template-columns:minmax(150px,1fr) 3fr auto;gap:16px;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+.cols a:hover{background:var(--plane)}.cols b{font-weight:600}
+.path{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(150px,1fr) 5fr;gap:8px 16px}
+.path ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 0}
+.path li:not(:last-child)::after{content:"→";margin:0 12px;color:var(--mute)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 40px}
+.about p{margin:8px 0 0;max-width:60ch}
+pre{background:var(--plane);border-radius:5px;padding:12px;overflow-x:auto;font-size:13px;margin:10px 0 0}
+.crumb{margin-top:20px;font-size:15px;color:var(--mute)}
+.course{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"t s" "b s";grid-template-rows:auto 1fr;gap:0 48px;align-items:start}.course>.t{grid-area:t}.course>.b{grid-area:b}
+.side{grid-area:s;border:1.5px solid var(--ink);border-radius:6px;padding:20px;margin-top:32px;display:grid;gap:14px;background:var(--card)}
+.side dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}.side dt{color:var(--mute)}.side dd{margin:0;text-align:right}
+.side .btn{justify-content:center}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}thead th{border-bottom:1.5px solid var(--ink)}td{font-variant-numeric:tabular-nums}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:600}summary span{float:right;font-weight:400;color:var(--mute);font-size:15px}
+details ul{list-style:none;margin:0 0 14px;padding:0 0 0 18px}details li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;font-size:15px}
+footer{margin-top:64px;border-top:1.5px solid var(--ink);padding:20px 0 40px;font-size:15px}footer p{margin:0 0 6px;max-width:80ch}
+@media(max-width:800px){.course{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "s" "b";grid-template-rows:none}.side{margin-top:24px}#f-vendor{grid-column:1/-1}.find{grid-template-columns:1fr 1fr}.cols a{grid-template-columns:1fr auto}.cols a .d{display:none}.path{grid-template-columns:1fr}.path ol{display:grid}.path li:not(:last-child)::after{content:""}.shelf{grid-auto-columns:minmax(260px,82%)}}
+[hidden]{display:none!important}

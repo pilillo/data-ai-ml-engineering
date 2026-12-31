@@ -1,0 +1,3336 @@
+{
+ "collections": [
+  {
+   "id": "databricks",
+   "short": "Databricks",
+   "title": "Databricks certifications",
+   "repos": [
+    "https://github.com/pilillo/db-data-ai-certs"
+   ],
+   "courses": [
+    {
+     "id": "data-engineer-associate",
+     "title": "Data Engineer Associate",
+     "summary": "Load, transform and schedule data on Databricks: Auto Loader, Delta Lake, Unity Catalog and Lakeflow Jobs.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Beginner",
+     "topics": [
+      "Data Engineering"
+     ],
+     "roles": [
+      "Data Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 45,
+       "minutes": 90
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/data-engineer-associate/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/data-engineer-associate",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-dea-v1",
+     "lessons": 30,
+     "questions": 224,
+     "syllabus": [
+      {
+       "name": "Databricks Intelligence Platform",
+       "weight": 6,
+       "lessons": [
+        {
+         "id": "architecture",
+         "title": "How the platform fits together",
+         "minutes": 4
+        },
+        {
+         "id": "delta",
+         "title": "Delta Lake: reliable tables on files",
+         "minutes": 5
+        },
+        {
+         "id": "compute",
+         "title": "Choosing compute",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Data Ingestion and Loading",
+       "weight": 21,
+       "lessons": [
+        {
+         "id": "patterns",
+         "title": "Choosing an ingestion method",
+         "minutes": 5
+        },
+        {
+         "id": "autoloader",
+         "title": "Auto Loader basics",
+         "minutes": 5
+        },
+        {
+         "id": "schema",
+         "title": "When the files change shape",
+         "minutes": 5
+        },
+        {
+         "id": "copyinto",
+         "title": "COPY INTO, JSON and nested data",
+         "minutes": 5
+        },
+        {
+         "id": "connect",
+         "title": "Lakeflow Connect",
+         "minutes": 4
+        },
+        {
+         "id": "jdbc",
+         "title": "JDBC and REST sources",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Data Transformation and Modeling",
+       "weight": 22,
+       "lessons": [
+        {
+         "id": "clean",
+         "title": "From bronze to silver: cleaning data",
+         "minutes": 5
+        },
+        {
+         "id": "reshape",
+         "title": "Reshaping columns and rows",
+         "minutes": 4
+        },
+        {
+         "id": "joins",
+         "title": "Joins and unions",
+         "minutes": 5
+        },
+        {
+         "id": "aggregates",
+         "title": "Aggregates and duplicates",
+         "minutes": 4
+        },
+        {
+         "id": "gold",
+         "title": "Tables, views, materialized views and streaming tables",
+         "minutes": 5
+        },
+        {
+         "id": "quality",
+         "title": "Data quality checks",
+         "minutes": 4
+        },
+        {
+         "id": "tuning",
+         "title": "Spark tuning settings",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Working with Lakeflow Jobs",
+       "weight": 16,
+       "lessons": [
+        {
+         "id": "tasks",
+         "title": "Tasks, dependencies and run conditions",
+         "minutes": 4
+        },
+        {
+         "id": "control-flow",
+         "title": "Retries, branches, loops and repairs",
+         "minutes": 5
+        },
+        {
+         "id": "triggers",
+         "title": "Schedules and triggers",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Implementing CI/CD",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "git",
+         "title": "Git folders",
+         "minutes": 4
+        },
+        {
+         "id": "bundles",
+         "title": "Bundles: one codebase, several environments",
+         "minutes": 5
+        },
+        {
+         "id": "cli",
+         "title": "Deploying with the CLI",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Troubleshooting, Monitoring, and Optimization",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "runs",
+         "title": "Reading job runs",
+         "minutes": 4
+        },
+        {
+         "id": "sparkui",
+         "title": "Finding bottlenecks in the Spark UI",
+         "minutes": 5
+        },
+        {
+         "id": "failures",
+         "title": "Start-up, library and memory failures",
+         "minutes": 5
+        },
+        {
+         "id": "layout",
+         "title": "Liquid clustering and predictive optimization",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Governance and Security",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "tables",
+         "title": "Managed and external tables",
+         "minutes": 5
+        },
+        {
+         "id": "privileges",
+         "title": "Granting and revoking access",
+         "minutes": 5
+        },
+        {
+         "id": "masks",
+         "title": "Row filters and column masks",
+         "minutes": 4
+        },
+        {
+         "id": "abac",
+         "title": "ABAC: one policy for many tables",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "data-engineer-professional",
+     "title": "Data Engineer Professional",
+     "summary": "Production pipelines: bundles, streaming, change data capture, monitoring and cost.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Advanced",
+     "topics": [
+      "Data Engineering",
+      "Streaming"
+     ],
+     "roles": [
+      "Data Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 60,
+       "minutes": 120
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/data-engineer-professional/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/data-engineer-professional",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-dep-v1",
+     "lessons": 33,
+     "questions": 230,
+     "syllabus": [
+      {
+       "name": "Developing Code for Data Processing using Python and SQL",
+       "weight": 23,
+       "lessons": [
+        {
+         "id": "bundleproj",
+         "title": "Python projects in bundles",
+         "minutes": 5
+        },
+        {
+         "id": "deps",
+         "title": "When libraries won't install",
+         "minutes": 5
+        },
+        {
+         "id": "testing",
+         "title": "Testing transformations",
+         "minutes": 5
+        },
+        {
+         "id": "udfs",
+         "title": "Python, pandas and SQL functions",
+         "minutes": 5
+        },
+        {
+         "id": "stmv",
+         "title": "Streaming table or materialized view?",
+         "minutes": 5
+        },
+        {
+         "id": "autocdc",
+         "title": "AUTO CDC and slowly changing dimensions",
+         "minutes": 5
+        },
+        {
+         "id": "choose",
+         "title": "Structured Streaming or declarative pipelines?",
+         "minutes": 4
+        },
+        {
+         "id": "watermark",
+         "title": "Watermarks and output modes",
+         "minutes": 5
+        },
+        {
+         "id": "fbatch",
+         "title": "foreachBatch and checkpoints",
+         "minutes": 5
+        },
+        {
+         "id": "flow",
+         "title": "Control flow and automation in Lakeflow Jobs",
+         "minutes": 5
+        },
+        {
+         "id": "jobcompute",
+         "title": "Compute for jobs: serverless and beyond",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Data Ingestion & Acquisition",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "formats",
+         "title": "Formats and message buses",
+         "minutes": 5
+        },
+        {
+         "id": "dbcdc",
+         "title": "CDC from databases with Lakeflow Connect",
+         "minutes": 5
+        },
+        {
+         "id": "share",
+         "title": "OpenSharing and Clean Rooms",
+         "minutes": 5
+        },
+        {
+         "id": "federation",
+         "title": "Lakehouse Federation",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Data Manipulation",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "windows",
+         "title": "Windows, joins and aggregations at scale",
+         "minutes": 5
+        },
+        {
+         "id": "variant",
+         "title": "Semi-structured data with VARIANT",
+         "minutes": 5
+        },
+        {
+         "id": "aifn",
+         "title": "AI functions in pipelines",
+         "minutes": 4
+        },
+        {
+         "id": "expect",
+         "title": "Expectations: warn, drop, fail, quarantine",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Monitoring and Alerting",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "systables",
+         "title": "System tables for cost, audit and workloads",
+         "minutes": 5
+        },
+        {
+         "id": "eventlog",
+         "title": "Pipeline event logs and the APIs",
+         "minutes": 5
+        },
+        {
+         "id": "alerts",
+         "title": "Alerts on metrics, quality and cost",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Cost & Performance Optimization",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "managedpo",
+         "title": "Managed tables and predictive optimization",
+         "minutes": 5
+        },
+        {
+         "id": "liquid",
+         "title": "Liquid clustering, partitioning and Z-order",
+         "minutes": 5
+        },
+        {
+         "id": "dvcache",
+         "title": "Deletion vectors and caching",
+         "minutes": 4
+        },
+        {
+         "id": "cdf",
+         "title": "Change Data Feed",
+         "minutes": 4
+        },
+        {
+         "id": "qprofile",
+         "title": "Reading the query profile",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Ensuring Data Security and Compliance",
+       "weight": 8,
+       "lessons": [
+        {
+         "id": "abac",
+         "title": "Least privilege and ABAC policies",
+         "minutes": 5
+        },
+        {
+         "id": "purge",
+         "title": "Anonymization, PII controls and data purging",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Data Governance",
+       "weight": 5,
+       "lessons": [
+        {
+         "id": "govern",
+         "title": "Tags, comments and permission inheritance",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Debugging and Deploying",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "repair",
+         "title": "Diagnosing failures and repairing runs",
+         "minutes": 5
+        },
+        {
+         "id": "deploy",
+         "title": "Deploying with bundles and Git folders",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Data Modeling",
+       "weight": 5,
+       "lessons": [
+        {
+         "id": "model",
+         "title": "Designing tables and dimensional models",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "spark-developer-associate",
+     "title": "Spark Developer Associate",
+     "summary": "How Spark runs your code, the DataFrame API, Spark SQL, tuning and Structured Streaming.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Intermediate",
+     "topics": [
+      "Data Engineering",
+      "Streaming"
+     ],
+     "roles": [
+      "Data Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 45,
+       "minutes": 90
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/spark-developer-associate/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/spark-developer-associate",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-spark-v1",
+     "lessons": 26,
+     "questions": 210,
+     "syllabus": [
+      {
+       "name": "Apache Spark Architecture and Components",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "whyspark",
+         "title": "What Spark is good at",
+         "minutes": 4
+        },
+        {
+         "id": "architecture",
+         "title": "Driver, executors and the cluster",
+         "minutes": 5
+        },
+        {
+         "id": "hierarchy",
+         "title": "Jobs, stages and tasks",
+         "minutes": 5
+        },
+        {
+         "id": "lazy",
+         "title": "Transformations, actions and lazy evaluation",
+         "minutes": 4
+        },
+        {
+         "id": "partitions",
+         "title": "Partitions and shuffles",
+         "minutes": 5
+        },
+        {
+         "id": "caching",
+         "title": "Caching, storage levels and garbage collection",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Using Spark SQL",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "readwrite",
+         "title": "Reading and writing data sources",
+         "minutes": 5
+        },
+        {
+         "id": "filesjdbc",
+         "title": "SQL on files, and JDBC",
+         "minutes": 4
+        },
+        {
+         "id": "tablesviews",
+         "title": "Persistent tables and temporary views",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Developing Apache Spark DataFrame/DataSet API Applications",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "columns",
+         "title": "Selecting, adding, renaming and dropping columns",
+         "minutes": 5
+        },
+        {
+         "id": "rows",
+         "title": "Filtering rows, splitting strings, exploding arrays",
+         "minutes": 5
+        },
+        {
+         "id": "clean",
+         "title": "Duplicates, missing values and validation",
+         "minutes": 5
+        },
+        {
+         "id": "agg",
+         "title": "Aggregations and summary statistics",
+         "minutes": 5
+        },
+        {
+         "id": "dates",
+         "title": "Dates, timestamps and Unix time",
+         "minutes": 5
+        },
+        {
+         "id": "joins",
+         "title": "Joins and unions",
+         "minutes": 5
+        },
+        {
+         "id": "sortcollect",
+         "title": "Sorting, collecting and schemas",
+         "minutes": 5
+        },
+        {
+         "id": "udfs",
+         "title": "User-defined functions",
+         "minutes": 5
+        },
+        {
+         "id": "sharedvars",
+         "title": "Broadcast variables and accumulators",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Troubleshooting and Tuning Apache Spark DataFrame API Applications",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "tuningparts",
+         "title": "Repartitioning, coalescing and skew",
+         "minutes": 5
+        },
+        {
+         "id": "aqe",
+         "title": "Adaptive Query Execution",
+         "minutes": 4
+        },
+        {
+         "id": "logs",
+         "title": "Logs, the Spark UI and out-of-memory errors",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Structured Streaming",
+       "weight": 10,
+       "lessons": [
+        {
+         "id": "ssmodel",
+         "title": "The Structured Streaming model",
+         "minutes": 5
+        },
+        {
+         "id": "ssout",
+         "title": "Output modes, sinks, windows and aggregations",
+         "minutes": 5
+        },
+        {
+         "id": "ssdedup",
+         "title": "Streaming deduplication",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Using Spark Connect to Deploy Applications",
+       "weight": 5,
+       "lessons": [
+        {
+         "id": "connect",
+         "title": "Spark Connect and deployment modes",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Using Pandas API on Spark",
+       "weight": 5,
+       "lessons": [
+        {
+         "id": "pandas",
+         "title": "Pandas API on Spark and pandas UDFs",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "machine-learning-associate",
+     "title": "Machine Learning Associate",
+     "summary": "Feature engineering, MLflow tracking, model development and deployment on Databricks.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Intermediate",
+     "topics": [
+      "Machine Learning"
+     ],
+     "roles": [
+      "ML Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 45,
+       "minutes": 90
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/machine-learning-associate/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/machine-learning-associate",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-mla-v1",
+     "lessons": 27,
+     "questions": 180,
+     "syllabus": [
+      {
+       "name": "Databricks Machine Learning",
+       "weight": 36,
+       "lessons": [
+        {
+         "id": "mlops",
+         "title": "MLOps on Databricks and ML runtimes",
+         "minutes": 5
+        },
+        {
+         "id": "deploycode",
+         "title": "Promoting code or promoting models",
+         "minutes": 4
+        },
+        {
+         "id": "featuretables",
+         "title": "Feature tables in Unity Catalog",
+         "minutes": 5
+        },
+        {
+         "id": "trainscore",
+         "title": "Training and scoring with feature tables",
+         "minutes": 5
+        },
+        {
+         "id": "tracking",
+         "title": "Logging runs with MLflow Tracking",
+         "minutes": 5
+        },
+        {
+         "id": "searchruns",
+         "title": "Finding and comparing runs",
+         "minutes": 4
+        },
+        {
+         "id": "registry",
+         "title": "Registering models in Unity Catalog",
+         "minutes": 5
+        },
+        {
+         "id": "aliases",
+         "title": "Aliases and tags in the model lifecycle",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Data Processing",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "summary",
+         "title": "Summary statistics and data profiles",
+         "minutes": 4
+        },
+        {
+         "id": "outliers",
+         "title": "Removing outliers with standard deviation or IQR",
+         "minutes": 4
+        },
+        {
+         "id": "viz",
+         "title": "Visualising and comparing features",
+         "minutes": 4
+        },
+        {
+         "id": "imputation",
+         "title": "Imputing missing values",
+         "minutes": 4
+        },
+        {
+         "id": "encoding",
+         "title": "One-hot encoding and log transforms",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Model Development",
+       "weight": 31,
+       "lessons": [
+        {
+         "id": "algos",
+         "title": "Is ML the right tool, and which algorithm?",
+         "minutes": 5
+        },
+        {
+         "id": "imbalance",
+         "title": "Handling imbalanced classes",
+         "minutes": 4
+        },
+        {
+         "id": "pipelines",
+         "title": "Estimators, transformers and training pipelines",
+         "minutes": 5
+        },
+        {
+         "id": "search",
+         "title": "Grid, random and Bayesian search",
+         "minutes": 5
+        },
+        {
+         "id": "optuna",
+         "title": "Distributed tuning with Optuna and parallel single-node models",
+         "minutes": 5
+        },
+        {
+         "id": "clfmetrics",
+         "title": "Classification metrics",
+         "minutes": 5
+        },
+        {
+         "id": "regmetrics",
+         "title": "Regression metrics",
+         "minutes": 4
+        },
+        {
+         "id": "biasvar",
+         "title": "Model complexity and the bias–variance trade-off",
+         "minutes": 4
+        },
+        {
+         "id": "shap",
+         "title": "Explaining models: SHAP and feature importance",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Model Deployment and Monitoring",
+       "weight": 13,
+       "lessons": [
+        {
+         "id": "servingmodes",
+         "title": "Batch, real-time and streaming inference",
+         "minutes": 4
+        },
+        {
+         "id": "batchstream",
+         "title": "Batch inference with pandas and streaming with Lakeflow",
+         "minutes": 4
+        },
+        {
+         "id": "modelserving",
+         "title": "Deploying, querying and splitting traffic on Model Serving",
+         "minutes": 5
+        },
+        {
+         "id": "drift",
+         "title": "Detecting drift with data profiling",
+         "minutes": 5
+        },
+        {
+         "id": "custommetrics",
+         "title": "Custom metrics for monitoring",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "machine-learning-professional",
+     "title": "Machine Learning Professional",
+     "summary": "Spark ML, distributed tuning, MLOps and model serving at scale.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Advanced",
+     "topics": [
+      "Machine Learning"
+     ],
+     "roles": [
+      "ML Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 59,
+       "minutes": 120
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/machine-learning-professional/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/machine-learning-professional",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-mlp-v1",
+     "lessons": 30,
+     "questions": 215,
+     "syllabus": [
+      {
+       "name": "Model Development",
+       "weight": 44,
+       "lessons": [
+        {
+         "id": "whensparkml",
+         "title": "When Spark ML is the right choice",
+         "minutes": 4
+        },
+        {
+         "id": "sparkpipes",
+         "title": "Spark ML pipelines for a use case",
+         "minutes": 5
+        },
+        {
+         "id": "tuneeval",
+         "title": "Tuning and evaluating Spark ML models",
+         "minutes": 5
+        },
+        {
+         "id": "scoresparkml",
+         "title": "Scoring Spark ML models in batch and streaming",
+         "minutes": 4
+        },
+        {
+         "id": "pandasapi",
+         "title": "Scaling with pandas UDFs and pandas function APIs",
+         "minutes": 5
+        },
+        {
+         "id": "scaling",
+         "title": "Vertical vs horizontal scaling; data vs model parallelism",
+         "minutes": 5
+        },
+        {
+         "id": "optunadist",
+         "title": "Distributed Optuna tuning integrated with MLflow",
+         "minutes": 5
+        },
+        {
+         "id": "ray",
+         "title": "Ray Tune, Ray on Spark, and Ray vs Spark",
+         "minutes": 5
+        },
+        {
+         "id": "nested",
+         "title": "Nested runs and custom logging in MLflow",
+         "minutes": 5
+        },
+        {
+         "id": "custompyfunc",
+         "title": "Custom model objects with real-time feature engineering",
+         "minutes": 5
+        },
+        {
+         "id": "pointintime",
+         "title": "Point-in-time correct feature lookups",
+         "minutes": 5
+        },
+        {
+         "id": "featurepipes",
+         "title": "Automated feature computation pipelines",
+         "minutes": 4
+        },
+        {
+         "id": "onlinetables",
+         "title": "Online tables and online stores for low latency",
+         "minutes": 5
+        },
+        {
+         "id": "ondemand",
+         "title": "On-demand features and feature serving",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "MLOps",
+       "weight": 44,
+       "lessons": [
+        {
+         "id": "deploycode",
+         "title": "Model lifecycle pipelines: the deploy code strategy",
+         "minutes": 5
+        },
+        {
+         "id": "lifecyclefeat",
+         "title": "Databricks features across the model lifecycle",
+         "minutes": 4
+        },
+        {
+         "id": "unittests",
+         "title": "Unit testing ML code in Databricks",
+         "minutes": 5
+        },
+        {
+         "id": "integration",
+         "title": "Integration tests and test stages",
+         "minutes": 5
+        },
+        {
+         "id": "bundles",
+         "title": "ML environments and bundles (DABs)",
+         "minutes": 5
+        },
+        {
+         "id": "retraining",
+         "title": "Automated retraining workflows",
+         "minutes": 5
+        },
+        {
+         "id": "selection",
+         "title": "Selecting the top model during automated retraining",
+         "minutes": 4
+        },
+        {
+         "id": "monitortypes",
+         "title": "Monitor types, metric tables and how to build a monitor",
+         "minutes": 5
+        },
+        {
+         "id": "drifttests",
+         "title": "Detecting drift: baselines, windows and statistical tests",
+         "minutes": 5
+        },
+        {
+         "id": "slicing",
+         "title": "Granularity, slicing and custom metrics",
+         "minutes": 5
+        },
+        {
+         "id": "inferencetables",
+         "title": "Inference tables, performance trends and alerts",
+         "minutes": 5
+        },
+        {
+         "id": "endpointhealth",
+         "title": "Monitoring endpoint health",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Model Deployment",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "strategies",
+         "title": "Deployment strategies: blue-green, canary, shadow, A/B",
+         "minutes": 5
+        },
+        {
+         "id": "rollout",
+         "title": "Rolling out models on Databricks Model Serving",
+         "minutes": 5
+        },
+        {
+         "id": "custompyfuncuc",
+         "title": "Registering custom PyFunc models with artifacts in Unity Catalog",
+         "minutes": 5
+        },
+        {
+         "id": "querydeploy",
+         "title": "Deploying and querying custom models: UI, REST and MLflow Deployments",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "genai-engineer-associate",
+     "title": "Generative AI Engineer Associate",
+     "summary": "Design, build, deploy and evaluate RAG and agent applications.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Intermediate",
+     "topics": [
+      "LLMs & GenAI",
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 45,
+       "minutes": 90
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/genai-engineer-associate/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/genai-engineer-associate",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-genai-v1",
+     "lessons": 36,
+     "questions": 279,
+     "syllabus": [
+      {
+       "name": "Design Applications",
+       "weight": 14,
+       "lessons": [
+        {
+         "id": "prompts",
+         "title": "Prompts that produce the format you need",
+         "minutes": 5
+        },
+        {
+         "id": "tasks",
+         "title": "From business goal to model task and pipeline",
+         "minutes": 5
+        },
+        {
+         "id": "tools",
+         "title": "Tools and multi-stage reasoning",
+         "minutes": 5
+        },
+        {
+         "id": "bricks",
+         "title": "Agent Bricks: ready-made agents",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Data Preparation",
+       "weight": 14,
+       "lessons": [
+        {
+         "id": "extract",
+         "title": "Extracting text from source documents",
+         "minutes": 4
+        },
+        {
+         "id": "chunking",
+         "title": "Chunking strategies",
+         "minutes": 5
+        },
+        {
+         "id": "writechunks",
+         "title": "Cleaning content and writing chunks to Delta",
+         "minutes": 4
+        },
+        {
+         "id": "retrievalq",
+         "title": "Retrieval quality, advanced chunking and re-ranking",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Application Development",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "frameworks",
+         "title": "LangChain and similar frameworks",
+         "minutes": 4
+        },
+        {
+         "id": "agentfw",
+         "title": "Building agents with MLflow and Agent Framework",
+         "minutes": 5
+        },
+        {
+         "id": "genie",
+         "title": "Multi-agent systems, Genie spaces and conversational data access",
+         "minutes": 4
+        },
+        {
+         "id": "augment",
+         "title": "Augmenting prompts and steering output",
+         "minutes": 5
+        },
+        {
+         "id": "assess",
+         "title": "Spotting quality and safety problems in responses",
+         "minutes": 4
+        },
+        {
+         "id": "choosellm",
+         "title": "Choosing an LLM for the application",
+         "minutes": 5
+        },
+        {
+         "id": "embedding",
+         "title": "Choosing an embedding model",
+         "minutes": 4
+        },
+        {
+         "id": "modelcards",
+         "title": "Model hubs, model cards and experiment metrics",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Assembling and Deploying Applications",
+       "weight": 22,
+       "lessons": [
+        {
+         "id": "pyfunc",
+         "title": "Coding a chain as a pyfunc model",
+         "minutes": 5
+        },
+        {
+         "id": "ragreg",
+         "title": "RAG building blocks and registering in Unity Catalog",
+         "minutes": 5
+        },
+        {
+         "id": "vsconcepts",
+         "title": "Vector Search: concepts and configuration",
+         "minutes": 5
+        },
+        {
+         "id": "vsquery",
+         "title": "Creating and querying a Vector Search index",
+         "minutes": 4
+        },
+        {
+         "id": "fmapi",
+         "title": "Serving with Foundation Model APIs and Model Serving",
+         "minutes": 5
+        },
+        {
+         "id": "aiquery",
+         "title": "Batch inference with ai_query()",
+         "minutes": 4
+        },
+        {
+         "id": "endpointaccess",
+         "title": "Controlling access to resources from serving endpoints",
+         "minutes": 4
+        },
+        {
+         "id": "memory",
+         "title": "Memory and persistent state for agents",
+         "minutes": 4
+        },
+        {
+         "id": "mcp",
+         "title": "Integrating MCP servers",
+         "minutes": 5
+        },
+        {
+         "id": "promptreg",
+         "title": "Prompt version control and lifecycle",
+         "minutes": 5
+        },
+        {
+         "id": "cicd",
+         "title": "CI/CD for GenAI applications",
+         "minutes": 5
+        },
+        {
+         "id": "ui",
+         "title": "User-facing interfaces for agents",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Governance",
+       "weight": 8,
+       "lessons": [
+        {
+         "id": "guardrails",
+         "title": "Guardrails against harmful inputs and outputs",
+         "minutes": 5
+        },
+        {
+         "id": "masking",
+         "title": "Masking and handling problematic text",
+         "minutes": 4
+        },
+        {
+         "id": "licensing",
+         "title": "Licensing and legal risk of data sources",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Evaluation and Monitoring",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "evallifecycle",
+         "title": "Evaluation vs monitoring and mlflow.genai.evaluate",
+         "minutes": 5
+        },
+        {
+         "id": "judges",
+         "title": "LLM judges and which need ground truth",
+         "minutes": 5
+        },
+        {
+         "id": "scorers",
+         "title": "Custom scorers and expert feedback",
+         "minutes": 5
+        },
+        {
+         "id": "monitoring",
+         "title": "Monitoring live endpoints: inference tables and Agent Monitoring",
+         "minutes": 5
+        },
+        {
+         "id": "gateway",
+         "title": "AI Gateway, usage tracking and controlling cost",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "context-engineer-associate",
+     "title": "Context Engineer Associate",
+     "summary": "What goes in the context window: instructions, retrieval, memory and tools for agents.",
+     "vendor": "Databricks",
+     "type": "Certification",
+     "level": "Intermediate",
+     "topics": [
+      "LLMs & GenAI",
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mock exam",
+       "full": "",
+       "questions": 45,
+       "minutes": 90
+      }
+     ],
+     "url": "https://pilillo.github.io/db-data-ai-certs/courses/context-engineer-associate/",
+     "source": "https://github.com/pilillo/db-data-ai-certs/tree/HEAD/courses/context-engineer-associate",
+     "repo": "db-data-ai-certs",
+     "storage_key": "db-certs-context-v1",
+     "lessons": 31,
+     "questions": 199,
+     "syllabus": [
+      {
+       "name": "Foundations of Context Engineering",
+       "weight": 16,
+       "lessons": [
+        {
+         "id": "whatis",
+         "title": "What context engineering is",
+         "minutes": 4
+        },
+        {
+         "id": "failmodes",
+         "title": "Context failure modes",
+         "minutes": 5
+        },
+        {
+         "id": "techniques",
+         "title": "Matching failures to context techniques",
+         "minutes": 5
+        },
+        {
+         "id": "proactive",
+         "title": "Proactive strategies that reduce context pressure",
+         "minutes": 4
+        },
+        {
+         "id": "degradation",
+         "title": "Detecting and fixing long-context degradation",
+         "minutes": 4
+        },
+        {
+         "id": "reasoning",
+         "title": "Reasoning modes and token budgets",
+         "minutes": 4
+        },
+        {
+         "id": "stack",
+         "title": "The Databricks stack for context",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "System Prompt and Instruction Design",
+       "weight": 9,
+       "lessons": [
+        {
+         "id": "sysprompt",
+         "title": "System prompts at the right altitude",
+         "minutes": 5
+        },
+        {
+         "id": "fewshot",
+         "title": "Choosing few-shot examples under a token budget",
+         "minutes": 4
+        },
+        {
+         "id": "promptexp",
+         "title": "Comparing prompt configurations with MLflow",
+         "minutes": 4
+        },
+        {
+         "id": "genieinstr",
+         "title": "Genie instructions, sample questions and trusted SQL",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Knowledge Retrieval and Genie Configuration",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "ucmeta",
+         "title": "Unity Catalog metadata that agents rely on",
+         "minutes": 5
+        },
+        {
+         "id": "govspace",
+         "title": "Constraining agents to authoritative sources",
+         "minutes": 5
+        },
+        {
+         "id": "geniecurate",
+         "title": "Curating Unity Catalog objects for a Genie space",
+         "minutes": 4
+        },
+        {
+         "id": "aisearchdiag",
+         "title": "Diagnosing AI Search configuration problems",
+         "minutes": 5
+        },
+        {
+         "id": "ragpipeline",
+         "title": "A RAG pipeline over a governed document corpus",
+         "minutes": 5
+        },
+        {
+         "id": "jit",
+         "title": "Pre-inference vs just-in-time retrieval",
+         "minutes": 5
+        },
+        {
+         "id": "retrievalfail",
+         "title": "Diagnosing retrieval failures with MLflow and Unity Catalog",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Memory Architecture with Lakebase and MLflow",
+       "weight": 18,
+       "lessons": [
+        {
+         "id": "memtypes",
+         "title": "Memory types and matching them to the information need",
+         "minutes": 5
+        },
+        {
+         "id": "state",
+         "title": "Scratchpads, durable state and retrieval balance",
+         "minutes": 4
+        },
+        {
+         "id": "lakebase",
+         "title": "Durable agent memory with Lakebase",
+         "minutes": 5
+        },
+        {
+         "id": "memretrieval",
+         "title": "Retrieving memories: semantic or structured, static or dynamic",
+         "minutes": 4
+        },
+        {
+         "id": "evalctx",
+         "title": "Evaluating context configurations with MLflow 3",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Tool Design, MCP, and Agent Context",
+       "weight": 13,
+       "lessons": [
+        {
+         "id": "uctools",
+         "title": "Choosing and describing tools in Unity Catalog",
+         "minutes": 5
+        },
+        {
+         "id": "disclosure",
+         "title": "Progressive disclosure of MCP tools",
+         "minutes": 5
+        },
+        {
+         "id": "skills",
+         "title": "Agent Skills and clearing tool outputs",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Context Compression and Compaction",
+       "weight": 11,
+       "lessons": [
+        {
+         "id": "compaction",
+         "title": "Trimming or compaction, and what is safe to remove",
+         "minutes": 5
+        },
+        {
+         "id": "compactprompt",
+         "title": "Writing and tuning compaction prompts",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Multi-Agent and Long-Horizon Task Design",
+       "weight": 13,
+       "lessons": [
+        {
+         "id": "sharedcontext",
+         "title": "Shared context in multi-agent systems",
+         "minutes": 5
+        },
+        {
+         "id": "boundaries",
+         "title": "Orchestrator load and agent boundaries",
+         "minutes": 4
+        },
+        {
+         "id": "longhorizon",
+         "title": "Long-horizon strategies",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "hub": "https://pilillo.github.io/db-data-ai-certs/"
+  },
+  {
+   "id": "aws",
+   "short": "AWS",
+   "title": "AWS certifications",
+   "repos": [
+    "https://github.com/pilillo/aws-cert"
+   ],
+   "courses": [
+    {
+     "id": "solution-architect",
+     "title": "Solutions Architect – Associate",
+     "summary": "Choose and combine AWS services into secure, resilient, fast and affordable architectures. Written for AWS beginners.",
+     "vendor": "AWS",
+     "type": "Certification",
+     "topics": [
+      "Cloud"
+     ],
+     "code": "SAA-C03",
+     "level": "Beginner",
+     "roles": [
+      "Data Engineer"
+     ],
+     "exams": [
+      {
+       "name": "SAA-C03",
+       "full": "",
+       "questions": 65,
+       "minutes": 130
+      }
+     ],
+     "url": "https://pilillo.github.io/aws-cert/solution-architect/",
+     "source": "https://github.com/pilillo/aws-cert/tree/HEAD/solution-architect",
+     "repo": "aws-cert",
+     "storage_key": "aws-saa-c03-trainer-v1",
+     "lessons": 36,
+     "questions": 355,
+     "syllabus": [
+      {
+       "name": "Design Secure Architectures",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "foundations",
+         "title": "AWS foundations: Regions, AZs and shared responsibility",
+         "minutes": 4
+        },
+        {
+         "id": "iam",
+         "title": "IAM: users, groups, roles and policy evaluation",
+         "minutes": 5
+        },
+        {
+         "id": "multi-account",
+         "title": "Organizations, SCPs, Identity Center and Cognito",
+         "minutes": 6
+        },
+        {
+         "id": "vpc-basics",
+         "title": "VPC basics: subnets, routes, internet and NAT gateways",
+         "minutes": 6
+        },
+        {
+         "id": "vpc-security",
+         "title": "Security groups, NACLs and VPC endpoints",
+         "minutes": 6
+        },
+        {
+         "id": "follow-the-packet",
+         "title": "Follow the packet: route priority, return traffic, \"can X reach Y?\"",
+         "minutes": 5
+        },
+        {
+         "id": "hybrid-protection",
+         "title": "VPN, Direct Connect, WAF and Shield",
+         "minutes": 6
+        },
+        {
+         "id": "encryption",
+         "title": "Encryption and secrets: KMS, CloudHSM, ACM, Secrets Manager",
+         "minutes": 6
+        },
+        {
+         "id": "data-protection",
+         "title": "Protecting data: S3 security, Object Lock, backups",
+         "minutes": 5
+        },
+        {
+         "id": "security-services",
+         "title": "Security services in practice: detect, investigate, harden, prove",
+         "minutes": 6
+        }
+       ]
+      },
+      {
+       "name": "Design Resilient Architectures",
+       "weight": 26,
+       "lessons": [
+        {
+         "id": "sqs",
+         "title": "Decoupling with queues: Amazon SQS",
+         "minutes": 5
+        },
+        {
+         "id": "events-apis",
+         "title": "SNS, EventBridge, Step Functions and API Gateway",
+         "minutes": 5
+        },
+        {
+         "id": "lambda",
+         "title": "Serverless compute: AWS Lambda",
+         "minutes": 5
+        },
+        {
+         "id": "containers",
+         "title": "Containers: ECS, EKS, Fargate and ECR",
+         "minutes": 5
+        },
+        {
+         "id": "managed-services",
+         "title": "Purpose-built managed services: AI, transfer, hybrid",
+         "minutes": 4
+        },
+        {
+         "id": "high-availability",
+         "title": "High availability: load balancers, Auto Scaling, Route 53",
+         "minutes": 5
+        },
+        {
+         "id": "disaster-recovery",
+         "title": "Disaster recovery: RPO, RTO and the four strategies",
+         "minutes": 5
+        },
+        {
+         "id": "dns",
+         "title": "DNS with Route 53: zones, records, hybrid DNS",
+         "minutes": 4
+        },
+        {
+         "id": "monitoring",
+         "title": "Monitoring and audit: CloudWatch, CloudTrail, Config",
+         "minutes": 5
+        },
+        {
+         "id": "operations",
+         "title": "Operating at scale: Systems Manager, CloudFormation, Beanstalk",
+         "minutes": 4
+        },
+        {
+         "id": "governance-tools",
+         "title": "Governance and management tools: Service Catalog, License Manager, Health and observability",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Design High-Performing Architectures",
+       "weight": 24,
+       "lessons": [
+        {
+         "id": "s3",
+         "title": "Amazon S3: object storage that scales",
+         "minutes": 5
+        },
+        {
+         "id": "block-file",
+         "title": "Block and file storage: EBS, EFS, FSx, Storage Gateway",
+         "minutes": 6
+        },
+        {
+         "id": "s3-advanced",
+         "title": "Advanced S3: access points, CORS, batch jobs, Storage Lens",
+         "minutes": 4
+        },
+        {
+         "id": "ec2",
+         "title": "EC2: instance families, placement and hibernation",
+         "minutes": 4
+        },
+        {
+         "id": "autoscaling",
+         "title": "Scaling compute: Auto Scaling policies",
+         "minutes": 4
+        },
+        {
+         "id": "relational",
+         "title": "Relational databases: RDS, Aurora, replicas, proxies",
+         "minutes": 6
+        },
+        {
+         "id": "nosql-cache",
+         "title": "DynamoDB, ElastiCache and purpose-built databases",
+         "minutes": 5
+        },
+        {
+         "id": "edge-network",
+         "title": "CloudFront, Global Accelerator, peering and Transit Gateway",
+         "minutes": 5
+        },
+        {
+         "id": "connectivity-choices",
+         "title": "Choosing connectivity: peering, Transit Gateway, PrivateLink, VPN, Direct Connect",
+         "minutes": 5
+        },
+        {
+         "id": "streaming",
+         "title": "Streaming data: Kinesis, Firehose, MSK",
+         "minutes": 5
+        },
+        {
+         "id": "data-lakes",
+         "title": "Data lakes: Glue, Athena, Lake Formation, EMR, Redshift",
+         "minutes": 6
+        },
+        {
+         "id": "migration",
+         "title": "Moving data and apps: DataSync, Snow, DMS, MGN",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Design Cost-Optimized Architectures",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "cost-storage",
+         "title": "Cost-optimized storage: S3 classes, lifecycle, EBS",
+         "minutes": 5
+        },
+        {
+         "id": "cost-compute",
+         "title": "Cost-optimized compute: purchase options and cost tools",
+         "minutes": 5
+        },
+        {
+         "id": "cost-network",
+         "title": "Cost-optimized networks and databases",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "machine-learning-engineer",
+     "title": "Machine Learning Engineer – Associate",
+     "summary": "Prepare data, train and tune models, and run ML and foundation-model workloads on AWS.",
+     "vendor": "AWS",
+     "type": "Certification",
+     "topics": [
+      "Machine Learning",
+      "Cloud"
+     ],
+     "code": "MLA-C02",
+     "level": "Intermediate",
+     "roles": [
+      "ML Engineer"
+     ],
+     "exams": [
+      {
+       "name": "MLA-C02",
+       "full": "",
+       "questions": 65,
+       "minutes": 130
+      }
+     ],
+     "url": "https://pilillo.github.io/aws-cert/machine-learning-engineer/",
+     "source": "https://github.com/pilillo/aws-cert/tree/HEAD/machine-learning-engineer",
+     "repo": "aws-cert",
+     "storage_key": "aws-mla-c02-trainer-v1",
+     "lessons": 36,
+     "questions": 326,
+     "syllabus": [
+      {
+       "name": "Data Preparation for ML and AI",
+       "weight": 28,
+       "lessons": [
+        {
+         "id": "foundations",
+         "title": "Machine learning and foundation models in 5 minutes",
+         "minutes": 5
+        },
+        {
+         "id": "storage",
+         "title": "Where ML data lives: storage services and file formats",
+         "minutes": 5
+        },
+        {
+         "id": "ingestion",
+         "title": "Getting data in: batch, streaming and troubleshooting",
+         "minutes": 5
+        },
+        {
+         "id": "transform-tools",
+         "title": "Transforming data: Glue, DataBrew, EMR and Data Wrangler",
+         "minutes": 5
+        },
+        {
+         "id": "feature-engineering",
+         "title": "Feature engineering: scaling, encoding, binning and text",
+         "minutes": 5
+        },
+        {
+         "id": "feature-store",
+         "title": "SageMaker Feature Store: one source of features",
+         "minutes": 4
+        },
+        {
+         "id": "vectors",
+         "title": "Embeddings and vector stores",
+         "minutes": 5
+        },
+        {
+         "id": "rag-data",
+         "title": "Preparing documents for RAG and data for fine-tuning",
+         "minutes": 5
+        },
+        {
+         "id": "quality",
+         "title": "Data quality, cleaning and masking",
+         "minutes": 5
+        },
+        {
+         "id": "bias",
+         "title": "Labeling, class imbalance and bias",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "ML Model and Foundation Model Development",
+       "weight": 24,
+       "lessons": [
+        {
+         "id": "algorithms",
+         "title": "Choosing an algorithm: the SageMaker built-ins",
+         "minutes": 5
+        },
+        {
+         "id": "ai-services",
+         "title": "AWS AI services: ready-made models",
+         "minutes": 4
+        },
+        {
+         "id": "choose-fm",
+         "title": "Choosing a foundation model on Amazon Bedrock",
+         "minutes": 5
+        },
+        {
+         "id": "training",
+         "title": "Training on SageMaker AI: jobs, script mode, Spot and distribution",
+         "minutes": 5
+        },
+        {
+         "id": "tuning",
+         "title": "Hyperparameter tuning, overfitting and combining models",
+         "minutes": 5
+        },
+        {
+         "id": "customize",
+         "title": "Prompting, RAG or fine-tuning?",
+         "minutes": 6
+        },
+        {
+         "id": "metrics",
+         "title": "Measuring traditional models",
+         "minutes": 5
+        },
+        {
+         "id": "genai-eval",
+         "title": "Evaluating generative AI and RAG",
+         "minutes": 6
+        },
+        {
+         "id": "experiments",
+         "title": "Experiments, explanations and safe comparisons",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Deployment and Orchestration of ML and AI Workflows",
+       "weight": 24,
+       "lessons": [
+        {
+         "id": "inference",
+         "title": "Four ways to serve predictions",
+         "minutes": 5
+        },
+        {
+         "id": "containers",
+         "title": "Many models, containers and targets",
+         "minutes": 5
+        },
+        {
+         "id": "autoscaling",
+         "title": "Auto scaling, GPUs and instance choice",
+         "minutes": 5
+        },
+        {
+         "id": "iac",
+         "title": "VPC, infrastructure as code and deployment SDKs",
+         "minutes": 5
+        },
+        {
+         "id": "fm-deploy",
+         "title": "Deploying foundation models",
+         "minutes": 5
+        },
+        {
+         "id": "kb",
+         "title": "Bedrock Knowledge Bases and retrieval pipelines",
+         "minutes": 6
+        },
+        {
+         "id": "agents",
+         "title": "Agents: tools, protocols and AgentCore",
+         "minutes": 5
+        },
+        {
+         "id": "agent-state",
+         "title": "Agent memory, sessions and versions",
+         "minutes": 5
+        },
+        {
+         "id": "pipelines",
+         "title": "ML pipelines, retraining and Model Registry",
+         "minutes": 5
+        },
+        {
+         "id": "cicd",
+         "title": "CI/CD, safe rollouts and prompt versions",
+         "minutes": 6
+        }
+       ]
+      },
+      {
+       "name": "Operating, Monitoring, and Securing ML and AI Solutions",
+       "weight": 24,
+       "lessons": [
+        {
+         "id": "drift",
+         "title": "Drift: how models get worse in production",
+         "minutes": 5
+        },
+        {
+         "id": "online-testing",
+         "title": "Watching live models: metrics, A/B tests and shadow tests",
+         "minutes": 5
+        },
+        {
+         "id": "observability",
+         "title": "Observing foundation models and agents",
+         "minutes": 6
+        },
+        {
+         "id": "cost-infra",
+         "title": "Cost of training and hosting",
+         "minutes": 5
+        },
+        {
+         "id": "cost-genai",
+         "title": "Cost of tokens, agents and vectors",
+         "minutes": 5
+        },
+        {
+         "id": "security",
+         "title": "Securing access, networks and pipelines",
+         "minutes": 6
+        },
+        {
+         "id": "guardrails",
+         "title": "Guardrails and generative AI risks",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "hub": "https://pilillo.github.io/aws-cert/"
+  },
+  {
+   "id": "governance",
+   "short": "Governance",
+   "title": "AI governance and security certifications",
+   "repos": [
+    "https://github.com/pilillo/governance-certs"
+   ],
+   "courses": [
+    {
+     "id": "ai-act",
+     "title": "EU AI Act",
+     "summary": "The EU AI Act and AI governance in one course that prepares for four certifications.",
+     "vendor": "Multiple",
+     "type": "Certification",
+     "topics": [
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Governance"
+     ],
+     "level": "Beginner",
+     "exams": [
+      {
+       "name": "EXIN AICP",
+       "full": "Artificial Intelligence Compliance Professional",
+       "questions": 40,
+       "minutes": 90
+      },
+      {
+       "name": "PECB EU AI GP",
+       "full": "EU AI Governance Professional",
+       "questions": 80,
+       "minutes": 180
+      },
+      {
+       "name": "IAPP AIGP",
+       "full": "Artificial Intelligence Governance Professional",
+       "questions": 100,
+       "minutes": 180
+      },
+      {
+       "name": "A4Q AI Compliance",
+       "full": "AI Compliance (EU AI Act), offered by iSQI",
+       "questions": 40,
+       "minutes": 60
+      }
+     ],
+     "url": "https://pilillo.github.io/governance-certs/ai-act/trainer/",
+     "source": "https://github.com/pilillo/governance-certs/tree/HEAD/ai-act/trainer",
+     "repo": "governance-certs",
+     "storage_key": "governance-ai-act-v1",
+     "lessons": 24,
+     "questions": 270,
+     "syllabus": [
+      {
+       "name": "The AI Act in depth",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "purpose",
+         "title": "What the AI Act is and when it applies",
+         "minutes": 4
+        },
+        {
+         "id": "roles",
+         "title": "The roles: provider, deployer and the supply chain",
+         "minutes": 4
+        },
+        {
+         "id": "prohibited",
+         "title": "Prohibited practices",
+         "minutes": 4
+        },
+        {
+         "id": "highrisk",
+         "title": "Is it high-risk?",
+         "minutes": 5
+        },
+        {
+         "id": "requirements",
+         "title": "What a high-risk system must be able to do",
+         "minutes": 5
+        },
+        {
+         "id": "quality",
+         "title": "The provider's quality management system",
+         "minutes": 3
+        },
+        {
+         "id": "operators",
+         "title": "Duties along the value chain",
+         "minutes": 5
+        },
+        {
+         "id": "gpai",
+         "title": "General-purpose AI models",
+         "minutes": 5
+        },
+        {
+         "id": "governance",
+         "title": "Who supervises, and who may complain?",
+         "minutes": 4
+        },
+        {
+         "id": "incidents",
+         "title": "Incidents, fines and the calendar",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Trustworthy and ethical AI",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "gdpr",
+         "title": "GDPR for AI",
+         "minutes": 5
+        },
+        {
+         "id": "transparency",
+         "title": "Transparency and traceability",
+         "minutes": 4
+        },
+        {
+         "id": "ethics",
+         "title": "Ethical principles and bias",
+         "minutes": 4
+        },
+        {
+         "id": "fria",
+         "title": "Fundamental rights impact assessment",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "The AI Act in practice",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "sectors",
+         "title": "The AI Act in practice, sector by sector",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Standards and frameworks",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "standards",
+         "title": "Standards that help you comply",
+         "minutes": 4
+        },
+        {
+         "id": "nist",
+         "title": "NIST AI RMF and the OECD Principles",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Running AI governance",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "basics",
+         "title": "AI basics for governance people",
+         "minutes": 4
+        },
+        {
+         "id": "programme",
+         "title": "Building an AI governance programme",
+         "minutes": 4
+        },
+        {
+         "id": "otherlaws",
+         "title": "Other laws that apply to AI",
+         "minutes": 5
+        },
+        {
+         "id": "design",
+         "title": "Governing design, data and training",
+         "minutes": 5
+        },
+        {
+         "id": "release",
+         "title": "Testing, securing and releasing",
+         "minutes": 4
+        },
+        {
+         "id": "choose",
+         "title": "Choosing and buying AI",
+         "minutes": 4
+        },
+        {
+         "id": "monitor",
+         "title": "Monitoring, incidents and switching off",
+         "minutes": 4
+        }
+       ]
+      }
+     ],
+     "hub": "https://pilillo.github.io/governance-certs/ai-act/"
+    },
+    {
+     "id": "ai-security",
+     "title": "AI security",
+     "summary": "Threats to AI systems and the controls that stop them, for four certifications.",
+     "vendor": "Multiple",
+     "type": "Certification",
+     "topics": [
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Governance",
+      "AI Engineer"
+     ],
+     "level": "Intermediate",
+     "exams": [
+      {
+       "name": "CompTIA SecAI+",
+       "full": "SecAI+ CY0-001",
+       "questions": 60,
+       "minutes": 60
+      },
+      {
+       "name": "EXIN AISP",
+       "full": "AI Security Professional, based on the OWASP AI Exchange",
+       "questions": 40,
+       "minutes": 90
+      },
+      {
+       "name": "CSA TAISE",
+       "full": "Trusted AI Safety Expert, Cloud Security Alliance",
+       "questions": 60,
+       "minutes": 120
+      },
+      {
+       "name": "ISACA AAISM",
+       "full": "Advanced in AI Security Management",
+       "questions": 90,
+       "minutes": 150
+      }
+     ],
+     "url": "https://pilillo.github.io/governance-certs/ai-security/trainer/",
+     "source": "https://github.com/pilillo/governance-certs/tree/HEAD/ai-security/trainer",
+     "repo": "governance-certs",
+     "storage_key": "governance-ai-security-v1",
+     "lessons": 27,
+     "questions": 288,
+     "syllabus": [
+      {
+       "name": "AI basics and life cycle",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "ai-basics",
+         "title": "What AI is, in security terms",
+         "minutes": 4
+        },
+        {
+         "id": "ai-training",
+         "title": "Training, overfitting and drift",
+         "minutes": 4
+        },
+        {
+         "id": "prompting",
+         "title": "Prompts, roles and templates",
+         "minutes": 4
+        },
+        {
+         "id": "rag",
+         "title": "RAG, embeddings and fine-tuning",
+         "minutes": 5
+        },
+        {
+         "id": "lifecycle",
+         "title": "Security across the AI life cycle",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Threats and attacks",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "frameworks",
+         "title": "The threat lists you need to know",
+         "minutes": 5
+        },
+        {
+         "id": "threat-modelling",
+         "title": "Threat modelling an AI system",
+         "minutes": 5
+        },
+        {
+         "id": "injection",
+         "title": "Prompt injection, direct and indirect",
+         "minutes": 5
+        },
+        {
+         "id": "seven-layers",
+         "title": "Seven layers against prompt injection",
+         "minutes": 5
+        },
+        {
+         "id": "poisoning",
+         "title": "Data and model poisoning",
+         "minutes": 4
+        },
+        {
+         "id": "supply-chain",
+         "title": "The AI supply chain",
+         "minutes": 4
+        },
+        {
+         "id": "evasion",
+         "title": "Evasion and adversarial examples",
+         "minutes": 4
+        },
+        {
+         "id": "privacy-attacks",
+         "title": "Inversion, membership inference and theft",
+         "minutes": 4
+        },
+        {
+         "id": "agents",
+         "title": "Agents and excessive agency",
+         "minutes": 5
+        },
+        {
+         "id": "mcp",
+         "title": "Tools, MCP and agent identities",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Controls and operation",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "guardrails",
+         "title": "Guardrails and AI gateways",
+         "minutes": 4
+        },
+        {
+         "id": "access",
+         "title": "Access control for models, data and agents",
+         "minutes": 4
+        },
+        {
+         "id": "data",
+         "title": "Protecting data in AI systems",
+         "minutes": 5
+        },
+        {
+         "id": "cloud",
+         "title": "AI in the cloud",
+         "minutes": 4
+        },
+        {
+         "id": "monitoring",
+         "title": "Monitoring and logging",
+         "minutes": 4
+        },
+        {
+         "id": "red-teaming",
+         "title": "Testing and red teaming",
+         "minutes": 4
+        },
+        {
+         "id": "incidents",
+         "title": "AI incident response",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "AI in attack and defence",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "defenders",
+         "title": "AI as a tool for defenders",
+         "minutes": 5
+        },
+        {
+         "id": "attackers",
+         "title": "AI as a tool for attackers",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Governance and trust",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "governance",
+         "title": "Governance, roles and shadow AI",
+         "minutes": 5
+        },
+        {
+         "id": "standards",
+         "title": "Standards, law and suppliers",
+         "minutes": 5
+        },
+        {
+         "id": "responsible",
+         "title": "Responsible and explainable AI",
+         "minutes": 4
+        }
+       ]
+      }
+     ],
+     "hub": "https://pilillo.github.io/governance-certs/ai-security/"
+    }
+   ],
+   "hub": "https://pilillo.github.io/governance-certs/"
+  },
+  {
+   "id": "kafka",
+   "short": "Kafka",
+   "title": "Apache Kafka",
+   "repos": [
+    "https://github.com/pilillo/ccdak-sprint-trainer"
+   ],
+   "courses": [
+    {
+     "title": "Apache Kafka Developer",
+     "summary": "Producers, consumers, Streams, Connect and Schema Registry for the Confluent Certified Developer exam.",
+     "code": "CCDAK",
+     "type": "Certification",
+     "level": "Intermediate",
+     "vendor": "Confluent",
+     "topics": [
+      "Streaming",
+      "Data Engineering"
+     ],
+     "roles": [
+      "Data Engineer"
+     ],
+     "id": "ccdak",
+     "url": "https://pilillo.github.io/ccdak-sprint-trainer/",
+     "repo": "ccdak-sprint-trainer",
+     "lessons": 32,
+     "questions": 362,
+     "source": "https://github.com/pilillo/ccdak-sprint-trainer",
+     "exams": [
+      {
+       "name": "CCDAK",
+       "questions": 60,
+       "minutes": 90,
+       "full": ""
+      }
+     ],
+     "syllabus": [
+      {
+       "name": "Kafka fundamentals",
+       "weight": 23,
+       "lessons": [
+        {
+         "id": "kafka-basics",
+         "title": "Kafka in 5 minutes",
+         "minutes": 4
+        },
+        {
+         "id": "replication",
+         "title": "Replication, ISR and durability",
+         "minutes": 5
+        },
+        {
+         "id": "kraft",
+         "title": "KRaft and cluster metadata",
+         "minutes": 4
+        },
+        {
+         "id": "request-lifecycle",
+         "title": "Inside a request: resources and the request lifecycle",
+         "minutes": 5
+        },
+        {
+         "id": "storage",
+         "title": "Storage: segments, retention, compaction",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Application development",
+       "weight": 28,
+       "lessons": [
+        {
+         "id": "producer-basics",
+         "title": "Producer basics and partitioning",
+         "minutes": 4
+        },
+        {
+         "id": "producer-reliability",
+         "title": "Producer reliability: acks, retries, idempotence",
+         "minutes": 5
+        },
+        {
+         "id": "producer-throughput",
+         "title": "Producer throughput: batching and compression",
+         "minutes": 4
+        },
+        {
+         "id": "keys-headers",
+         "title": "Designing keys, partitions, headers and topic changes",
+         "minutes": 5
+        },
+        {
+         "id": "transactions",
+         "title": "Transactions and exactly-once",
+         "minutes": 5
+        },
+        {
+         "id": "consumer-groups",
+         "title": "Consumer groups and rebalancing",
+         "minutes": 5
+        },
+        {
+         "id": "offsets",
+         "title": "Offsets and delivery semantics",
+         "minutes": 5
+        },
+        {
+         "id": "consumer-liveness",
+         "title": "Consumer liveness and tuning",
+         "minutes": 4
+        },
+        {
+         "id": "schema-registry",
+         "title": "Schema Registry and the wire format",
+         "minutes": 4
+        },
+        {
+         "id": "schema-evolution",
+         "title": "Schema evolution and compatibility",
+         "minutes": 5
+        },
+        {
+         "id": "security",
+         "title": "Security: TLS, SASL and ACLs",
+         "minutes": 5
+        },
+        {
+         "id": "admin-api",
+         "title": "The Admin API: managing Kafka from code",
+         "minutes": 4
+        },
+        {
+         "id": "rest-proxy",
+         "title": "REST Proxy",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Kafka Connect",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "connect-architecture",
+         "title": "Kafka Connect architecture",
+         "minutes": 5
+        },
+        {
+         "id": "connect-data",
+         "title": "Converters, SMTs and error handling",
+         "minutes": 4
+        },
+        {
+         "id": "connect-rest",
+         "title": "Running Connect through REST",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Kafka Streams",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "streams-concepts",
+         "title": "Kafka Streams concepts",
+         "minutes": 5
+        },
+        {
+         "id": "streams-stateful",
+         "title": "Stateful processing and windows",
+         "minutes": 5
+        },
+        {
+         "id": "streams-joins",
+         "title": "Joins and co-partitioning",
+         "minutes": 4
+        },
+        {
+         "id": "streams-errors",
+         "title": "Streams: error handling and the Processor API",
+         "minutes": 5
+        },
+        {
+         "id": "ksqldb",
+         "title": "ksqlDB in one lesson",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Application testing",
+       "weight": 8,
+       "lessons": [
+        {
+         "id": "cli",
+         "title": "CLI essentials",
+         "minutes": 4
+        },
+        {
+         "id": "testing",
+         "title": "Testing Kafka applications",
+         "minutes": 5
+        },
+        {
+         "id": "scaling-deployment",
+         "title": "Scaling and deployment",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Observability",
+       "weight": 13,
+       "lessons": [
+        {
+         "id": "metrics",
+         "title": "Metrics that matter",
+         "minutes": 5
+        },
+        {
+         "id": "debugging",
+         "title": "Debugging and tracing",
+         "minutes": 3
+        },
+        {
+         "id": "logging-alerts",
+         "title": "Logging and alerts",
+         "minutes": 5
+        }
+       ]
+      }
+     ],
+     "storage_key": "ccdak-trainer-v1"
+    }
+   ]
+  },
+  {
+   "id": "pytorch",
+   "short": "PyTorch",
+   "title": "PyTorch",
+   "repos": [
+    "https://github.com/pilillo/pytorch-sprint-trainer",
+    "https://github.com/pilillo/pytorch-starter"
+   ],
+   "courses": [
+    {
+     "id": "pytorch",
+     "title": "PyTorch",
+     "summary": "From tensors to tabular data, evaluation, LLM fine-tuning and serving, in short lessons and sprints.",
+     "type": "Skill",
+     "level": "Beginner",
+     "vendor": "Open source",
+     "topics": [
+      "Machine Learning",
+      "LLMs & GenAI"
+     ],
+     "roles": [
+      "ML Engineer",
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/pytorch-sprint-trainer/",
+     "source": "https://github.com/pilillo/pytorch-sprint-trainer",
+     "repo": "pytorch-sprint-trainer",
+     "storage_key": "pytorch-sprint-trainer-v1",
+     "lessons": 28,
+     "questions": 269,
+     "syllabus": [
+      {
+       "name": "Foundations",
+       "weight": 25,
+       "lessons": [
+        {
+         "id": "tensors",
+         "title": "Tensors: shape, dtype, device, broadcasting",
+         "minutes": 4
+        },
+        {
+         "id": "views",
+         "title": "Views, copies and shape operations",
+         "minutes": 4
+        },
+        {
+         "id": "autograd",
+         "title": "Autograd: how gradients get computed",
+         "minutes": 5
+        },
+        {
+         "id": "modules",
+         "title": "nn.Module: parameters, buffers, train and eval",
+         "minutes": 4
+        },
+        {
+         "id": "data",
+         "title": "Dataset and DataLoader",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Training",
+       "weight": 25,
+       "lessons": [
+        {
+         "id": "loop",
+         "title": "The training loop, losses and optimizers",
+         "minutes": 4
+        },
+        {
+         "id": "checkpoints",
+         "title": "Checkpoints, resuming and training hygiene",
+         "minutes": 4
+        },
+        {
+         "id": "vision",
+         "title": "Vision: CNNs and transfer learning",
+         "minutes": 4
+        },
+        {
+         "id": "precision",
+         "title": "Speed: precision, torch.compile and hidden syncs",
+         "minutes": 4
+        },
+        {
+         "id": "memory",
+         "title": "Memory: accumulation, checkpointing and the OOM ladder",
+         "minutes": 4
+        },
+        {
+         "id": "errors",
+         "title": "Debugging: from error message to fix",
+         "minutes": 4
+        },
+        {
+         "id": "silent",
+         "title": "Silent bugs and debugging habits",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Tables, evaluation & tuning",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "tabular",
+         "title": "Tabular data: embeddings, preprocessing and the tree baseline",
+         "minutes": 4
+        },
+        {
+         "id": "timeseries",
+         "title": "Time series and sequence models",
+         "minutes": 4
+        },
+        {
+         "id": "metrics",
+         "title": "Splits and metrics",
+         "minutes": 4
+        },
+        {
+         "id": "calibration",
+         "title": "Imbalance, thresholds and calibration",
+         "minutes": 4
+        },
+        {
+         "id": "initnorm",
+         "title": "Diagnosis, initialization and normalization layers",
+         "minutes": 4
+        },
+        {
+         "id": "tuning",
+         "title": "Regularization, the learning rate and hyperparameter search",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Transformers & LLMs",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "attention",
+         "title": "Transformers: attention and a mini GPT",
+         "minutes": 4
+        },
+        {
+         "id": "modern",
+         "title": "Modern LLM blocks and the KV cache",
+         "minutes": 4
+        },
+        {
+         "id": "hf",
+         "title": "Hugging Face: transformers and datasets",
+         "minutes": 5
+        },
+        {
+         "id": "lora",
+         "title": "Fine-tuning LLMs: full, LoRA or QLoRA",
+         "minutes": 5
+        },
+        {
+         "id": "sft",
+         "title": "SFT: the recipe and its gotchas",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Scale & deploy",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "distributed",
+         "title": "Distributed training: DDP, FSDP and torchrun",
+         "minutes": 5
+        },
+        {
+         "id": "export",
+         "title": "Saving and exporting models",
+         "minutes": 4
+        },
+        {
+         "id": "quantize",
+         "title": "Quantization and serving models",
+         "minutes": 4
+        },
+        {
+         "id": "inference",
+         "title": "LLM inference: prefill, decode and the memory wall",
+         "minutes": 4
+        },
+        {
+         "id": "vllm",
+         "title": "Serving engines and vLLM",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "PyTorch Starter",
+     "summary": "A pocket course of 18 short chapters with scripts you can run, or open as notebooks.",
+     "type": "Hands-on",
+     "level": "Beginner",
+     "vendor": "Open source",
+     "topics": [
+      "Machine Learning"
+     ],
+     "roles": [
+      "ML Engineer",
+      "AI Engineer"
+     ],
+     "id": "pytorch-starter",
+     "url": "https://github.com/pilillo/pytorch-starter",
+     "repo": "pytorch-starter",
+     "lessons": 0,
+     "questions": 0,
+     "source": "https://github.com/pilillo/pytorch-starter",
+     "exams": [],
+     "syllabus": [
+      {
+       "name": "Chapters",
+       "weight": null,
+       "lessons": [
+        {
+         "title": "Setup"
+        },
+        {
+         "title": "Tensors"
+        },
+        {
+         "title": "Autograd"
+        },
+        {
+         "title": "nn.Module"
+        },
+        {
+         "title": "Data"
+        },
+        {
+         "title": "Training loop"
+        },
+        {
+         "title": "Vision"
+        },
+        {
+         "title": "Transformers from scratch"
+        },
+        {
+         "title": "Performance"
+        },
+        {
+         "title": "Distributed"
+        },
+        {
+         "title": "Hugging Face"
+        },
+        {
+         "title": "LLM fine-tuning"
+        },
+        {
+         "title": "Deployment"
+        },
+        {
+         "title": "Debugging"
+        },
+        {
+         "title": "LLM serving"
+        },
+        {
+         "title": "Tabular & time series"
+        },
+        {
+         "title": "Evaluation & metrics"
+        },
+        {
+         "title": "Making training work"
+        }
+       ]
+      }
+     ],
+     "facts": "18 chapters with code"
+    }
+   ]
+  },
+  {
+   "id": "llm",
+   "short": "LLM tuning",
+   "title": "LLM fine-tuning",
+   "repos": [
+    "https://github.com/pilillo/llm-tuning-playground"
+   ],
+   "courses": [
+    {
+     "id": "llm-fine-tuning",
+     "title": "LLM fine-tuning",
+     "summary": "SFT, DPO and GRPO with LoRA and QLoRA: which method to use, how to run it and how to evaluate it.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-tuning-playground/",
+     "source": "https://github.com/pilillo/llm-tuning-playground/tree/HEAD/trainer",
+     "repo": "llm-tuning-playground",
+     "storage_key": "llm-finetuning-trainer-v1",
+     "lessons": 19,
+     "questions": 156,
+     "syllabus": [
+      {
+       "name": "Foundations",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "map",
+         "title": "The post-training map: from base model to tuned model",
+         "minutes": 4
+        },
+        {
+         "id": "which",
+         "title": "Which method when? Choosing SFT, DPO or GRPO",
+         "minutes": 4
+        },
+        {
+         "id": "formats",
+         "title": "Dataset formats: messages, prompt–completion and preferences",
+         "minutes": 4
+        },
+        {
+         "id": "templates",
+         "title": "Chat templates, special tokens and the loss mask",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Efficient training",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "lora",
+         "title": "LoRA: training a small low-rank update",
+         "minutes": 4
+        },
+        {
+         "id": "knobs",
+         "title": "LoRA knobs: rank, alpha, target modules, learning rate",
+         "minutes": 4
+        },
+        {
+         "id": "qlora",
+         "title": "QLoRA: LoRA on a 4-bit base model",
+         "minutes": 5
+        },
+        {
+         "id": "memory",
+         "title": "Where GPU memory goes during training",
+         "minutes": 4
+        },
+        {
+         "id": "precision",
+         "title": "Devices and precision: CUDA, MPS, CPU and bf16/fp16/fp32",
+         "minutes": 4
+        },
+        {
+         "id": "oom",
+         "title": "Out of memory? The OOM ladder",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Methods: SFT, DPO, GRPO",
+       "weight": 35,
+       "lessons": [
+        {
+         "id": "sft",
+         "title": "SFT: next-token loss on the answer",
+         "minutes": 4
+        },
+        {
+         "id": "sftpractice",
+         "title": "SFT in practice: steps, schedules, packing and overfitting",
+         "minutes": 4
+        },
+        {
+         "id": "dpo",
+         "title": "DPO: learning from preference pairs",
+         "minutes": 5
+        },
+        {
+         "id": "dpopractice",
+         "title": "DPO in practice: beta, learning rate, SFT first, good pairs",
+         "minutes": 4
+        },
+        {
+         "id": "grpo",
+         "title": "GRPO: groups, advantages and no critic",
+         "minutes": 5
+        },
+        {
+         "id": "grpopractice",
+         "title": "GRPO in practice: batch shape, sampling and cost",
+         "minutes": 4
+        },
+        {
+         "id": "rewards",
+         "title": "Designing verifiable rewards",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Evaluate & ship",
+       "weight": 15,
+       "lessons": [
+        {
+         "id": "eval",
+         "title": "Evaluating a fine-tune: before vs after",
+         "minutes": 4
+        },
+        {
+         "id": "export",
+         "title": "Merging adapters and exporting the model",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "LLM Tuning Playground",
+     "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
+     "type": "Hands-on",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "id": "playground",
+     "url": "https://github.com/pilillo/llm-tuning-playground",
+     "repo": "llm-tuning-playground",
+     "lessons": 0,
+     "questions": 0,
+     "source": "https://github.com/pilillo/llm-tuning-playground",
+     "exams": [],
+     "syllabus": [
+      {
+       "name": "What you run",
+       "weight": null,
+       "lessons": [
+        {
+         "title": "Preview the training data"
+        },
+        {
+         "title": "Supervised fine-tuning (SFT)"
+        },
+        {
+         "title": "Preference tuning (DPO)"
+        },
+        {
+         "title": "RL with verifiable rewards (GRPO)"
+        },
+        {
+         "title": "Evaluate before and after"
+        },
+        {
+         "title": "Chat with the tuned model"
+        },
+        {
+         "title": "Merge LoRA into a standalone model"
+        }
+       ]
+      }
+     ],
+     "facts": "Code and configs"
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "short": "Agents",
+   "title": "LLM agents",
+   "repos": [
+    "https://github.com/pilillo/agentic-tutorial"
+   ],
+   "courses": [
+    {
+     "title": "Build LLM agents: the book",
+     "summary": "Build one pipeline with PydanticAI, LangGraph and Flink Agents, on a local model with no API key.",
+     "type": "Hands-on",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents",
+      "Streaming"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "id": "book",
+     "url": "https://pilillo.github.io/agentic-tutorial/",
+     "repo": "agentic-tutorial",
+     "lessons": 0,
+     "questions": 0,
+     "source": "https://github.com/pilillo/agentic-tutorial",
+     "exams": [],
+     "syllabus": [
+      {
+       "name": "Tracks",
+       "weight": null,
+       "lessons": [
+        {
+         "title": "PydanticAI: agents inside a service"
+        },
+        {
+         "title": "LangGraph: checkpointed workflows"
+        },
+        {
+         "title": "Flink Agents: agents on a stream"
+        }
+       ]
+      }
+     ],
+     "facts": "3 tracks with code"
+    },
+    {
+     "title": "Agents sprint trainer",
+     "summary": "Practice questions on every part of the agents book, each linked to the chapter it comes from.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "id": "agents",
+     "url": "https://pilillo.github.io/agentic-tutorial/trainer/",
+     "repo": "agentic-tutorial",
+     "lessons": 0,
+     "questions": 257,
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/trainer",
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "questions": 60,
+       "minutes": 90,
+       "full": ""
+      }
+     ],
+     "syllabus": [
+      {
+       "name": "Practice topics",
+       "weight": null,
+       "lessons": [
+        {
+         "title": "The agent loop"
+        },
+        {
+         "title": "Context and budgets"
+        },
+        {
+         "title": "Do you need an agent?"
+        },
+        {
+         "title": "Tools, approval and sandboxes"
+        },
+        {
+         "title": "Multi-agent patterns"
+        },
+        {
+         "title": "Deployment patterns"
+        },
+        {
+         "title": "Stateless and stateful agents"
+        },
+        {
+         "title": "PydanticAI"
+        },
+        {
+         "title": "LangGraph"
+        },
+        {
+         "title": "Flink and Flink Agents"
+        },
+        {
+         "title": "Memory and retrieval"
+        },
+        {
+         "title": "Untrusted input and security"
+        },
+        {
+         "title": "Change, replay and upgrades"
+        },
+        {
+         "title": "Failures, time and cost"
+        },
+        {
+         "title": "Testing, observability and evals"
+        },
+        {
+         "title": "Frameworks and platforms"
+        }
+       ]
+      }
+     ],
+     "storage_key": "agents-trainer-v1"
+    }
+   ]
+  }
+ ]
+}
