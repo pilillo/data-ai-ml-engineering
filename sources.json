@@ -13,6 +13,7 @@
       "id": "databricks",
       "short": "Databricks",
       "title": "Databricks certifications",
+      "also": ["agents/cloud-agents"],
       "repos": ["db-data-ai-certs"],
       "defaults": {
         "vendor": "Databricks",
@@ -81,6 +82,7 @@
       "id": "aws",
       "short": "AWS",
       "title": "AWS certifications",
+      "also": ["agents/cloud-agents"],
       "repos": ["aws-cert"],
       "defaults": {
         "vendor": "AWS",
@@ -341,6 +343,16 @@
           "topics": ["Agents", "Streaming"],
           "roles": ["AI Engineer", "Data Engineer"]
         },
+        "agentic-tutorial/courses/cloud-agents": {
+          "id": "cloud-agents",
+          "title": "Agents on AWS, Google Cloud, Azure and Databricks",
+          "summary": "One agent on four clouds: Strands on AgentCore, Google ADK, Microsoft Agent Framework and Databricks AgentKit, with lab code that runs on a laptop.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Multiple",
+          "topics": ["Agents", "Cloud"],
+          "roles": ["AI Engineer", "ML Engineer"]
+        },
         "agentic-tutorial/courses/production": {
           "id": "production",
           "title": "Agents in production",
@@ -387,7 +399,7 @@
           ],
           "storage_key": "agents-trainer-v1",
           "question_files": "trainer/questions/*.json",
-          "question_order": ["loop", "context", "when", "control", "multi", "deploy", "state", "pydantic-ai", "langgraph", "flink-agents", "memory", "security", "change", "operations", "evaluation", "landscape"]
+          "question_order": ["loop", "context", "when", "control", "multi", "deploy", "state", "pydantic-ai", "langgraph", "flink-agents", "memory", "security", "change", "operations", "evaluation", "landscape", "clouds", "aws", "google", "azure", "databricks"]
         }
       ]
     }
@@ -403,7 +415,7 @@
     },
     {
       "role": "AI Engineer",
-      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/how-agents-work", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/how-agents-work", "agents/cloud-agents", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
     },
     {
       "role": "AI Security Engineer",

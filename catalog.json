@@ -4029,8 +4029,8 @@
      "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/how-agents-work",
      "repo": "agentic-tutorial",
      "storage_key": "agents-how-agents-work-v1",
-     "lessons": 25,
-     "questions": 113,
+     "lessons": 22,
+     "questions": 108,
      "syllabus": [
       {
        "name": "The agent loop",
@@ -4152,27 +4152,12 @@
         {
          "id": "frameworks",
          "title": "What each framework provides",
-         "minutes": 8
+         "minutes": 9
         },
         {
          "id": "managed-platforms",
          "title": "Managed agent platforms",
          "minutes": 7
-        },
-        {
-         "id": "cloud-sdks-1",
-         "title": "The clouds' own SDKs: agents, tools and output",
-         "minutes": 8
-        },
-        {
-         "id": "cloud-sdks-2",
-         "title": "The clouds' own SDKs: memory, handoffs and approval",
-         "minutes": 10
-        },
-        {
-         "id": "cloud-sdks-3",
-         "title": "The clouds' own SDKs: deploying",
-         "minutes": 8
         },
         {
          "id": "pipeline",
@@ -4574,6 +4559,108 @@
      ]
     },
     {
+     "id": "cloud-agents",
+     "title": "Agents on AWS, Google Cloud, Azure and Databricks",
+     "summary": "One agent on four clouds: Strands on AgentCore, Google ADK, Microsoft Agent Framework and Databricks AgentKit, with lab code that runs on a laptop.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Multiple",
+     "topics": [
+      "Agents",
+      "Cloud"
+     ],
+     "roles": [
+      "AI Engineer",
+      "ML Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 25,
+       "minutes": 35
+      }
+     ],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/cloud-agents/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/cloud-agents",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-cloud-agents-v1",
+     "lessons": 8,
+     "questions": 50,
+     "syllabus": [
+      {
+       "name": "Comparing the SDKs",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "cloud-sdks-1",
+         "title": "The same agent in each SDK: tools and output",
+         "minutes": 8
+        },
+        {
+         "id": "cloud-sdks-2",
+         "title": "Memory, handoffs and approval in each SDK",
+         "minutes": 10
+        },
+        {
+         "id": "cloud-sdks-3",
+         "title": "Deploying, and the SDKs side by side",
+         "minutes": 9
+        },
+        {
+         "id": "compared",
+         "title": "Four clouds, one agent: what the runs showed",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "AWS",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "aws",
+         "title": "AWS: Strands Agents on AgentCore",
+         "minutes": 6
+        }
+       ]
+      },
+      {
+       "name": "Google Cloud",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "google",
+         "title": "Google Cloud: ADK on Agent Runtime",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Azure",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "azure",
+         "title": "Azure: Agent Framework on Foundry",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Databricks",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "databricks",
+         "title": "Databricks: AgentKit on Agent Runtime",
+         "minutes": 7
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "production",
      "title": "Agents in production",
      "summary": "Replay, untrusted input, failures, time and cost, then traces, error analysis, model judges and pass rates.",
@@ -4773,7 +4860,7 @@
      "url": "https://pilillo.github.io/agentic-tutorial/trainer/",
      "repo": "agentic-tutorial",
      "lessons": 0,
-     "questions": 257,
+     "questions": 302,
      "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/trainer",
      "exams": [
       {
@@ -4835,6 +4922,21 @@
         },
         {
          "title": "Frameworks and platforms"
+        },
+        {
+         "title": "The clouds' SDKs compared"
+        },
+        {
+         "title": "Strands and AgentCore"
+        },
+        {
+         "title": "ADK and Agent Runtime"
+        },
+        {
+         "title": "Agent Framework and Foundry"
+        },
+        {
+         "title": "AgentKit and Agent Runtime"
         }
        ]
       }
