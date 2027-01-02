@@ -2033,7 +2033,7 @@
   {
    "id": "governance",
    "short": "Governance",
-   "title": "AI governance and security certifications",
+   "title": "AI governance and security",
    "repos": [
     "https://github.com/pilillo/governance-certs"
    ],
@@ -2247,6 +2247,7 @@
       "Governance & Security"
      ],
      "roles": [
+      "AI Security",
       "AI Governance",
       "AI Engineer"
      ],
@@ -3471,7 +3472,8 @@
       "Governance & Security"
      ],
      "roles": [
-      "AI Engineer"
+      "AI Engineer",
+      "AI Security"
      ],
      "exams": [
       {
@@ -3608,6 +3610,172 @@
         {
          "id": "monitor",
          "title": "Running guardrails in production",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "agentic-red-teaming",
+     "title": "Agentic AI Red Teaming & Offensive Security",
+     "summary": "Attack AI agents with permission: prompt injection, jailbreaks, RAG and memory poisoning, tool misuse and multi-agent attacks, with garak, PyRIT and Promptfoo.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents",
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Security",
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/red-teaming/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/red-teaming",
+     "repo": "llm-courses",
+     "storage_key": "llm-red-teaming-trainer-v1",
+     "lessons": 22,
+     "questions": 182,
+     "syllabus": [
+      {
+       "name": "Foundations",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "what",
+         "title": "What changes when the target is an agent",
+         "minutes": 4
+        },
+        {
+         "id": "rules",
+         "title": "Rules of engagement and a safe lab",
+         "minutes": 4
+        },
+        {
+         "id": "owasp",
+         "title": "The two OWASP lists",
+         "minutes": 4
+        },
+        {
+         "id": "atlas",
+         "title": "MITRE ATLAS",
+         "minutes": 4
+        },
+        {
+         "id": "map",
+         "title": "Mapping the target",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Attacking the model and its context",
+       "weight": 33,
+       "lessons": [
+        {
+         "id": "direct",
+         "title": "Direct prompt injection",
+         "minutes": 4
+        },
+        {
+         "id": "indirect",
+         "title": "Indirect prompt injection",
+         "minutes": 5
+        },
+        {
+         "id": "families",
+         "title": "Jailbreak families",
+         "minutes": 5
+        },
+        {
+         "id": "adaptive",
+         "title": "Multi-turn and adaptive attacks",
+         "minutes": 5
+        },
+        {
+         "id": "exfil",
+         "title": "Leaks and exfiltration",
+         "minutes": 5
+        },
+        {
+         "id": "rag",
+         "title": "RAG poisoning",
+         "minutes": 4
+        },
+        {
+         "id": "memory",
+         "title": "Memory poisoning",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Attacking agents",
+       "weight": 27,
+       "lessons": [
+        {
+         "id": "misuse",
+         "title": "Tool misuse",
+         "minutes": 5
+        },
+        {
+         "id": "code",
+         "title": "From tool call to code execution",
+         "minutes": 5
+        },
+        {
+         "id": "privilege",
+         "title": "Privilege escalation and human trust",
+         "minutes": 5
+        },
+        {
+         "id": "multi",
+         "title": "Attacking multi-agent systems",
+         "minutes": 5
+        },
+        {
+         "id": "cascade",
+         "title": "Cascading failures and rogue agents",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Running a campaign",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "garak",
+         "title": "garak",
+         "minutes": 5
+        },
+        {
+         "id": "pyrit",
+         "title": "PyRIT",
+         "minutes": 5
+        },
+        {
+         "id": "promptfoo",
+         "title": "Promptfoo in CI, and choosing a tool",
+         "minutes": 5
+        },
+        {
+         "id": "measure",
+         "title": "Measuring results",
+         "minutes": 5
+        },
+        {
+         "id": "report",
+         "title": "Reporting and disclosure",
          "minutes": 5
         }
        ]

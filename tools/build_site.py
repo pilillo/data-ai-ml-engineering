@@ -40,9 +40,20 @@ def validate(cfg, cat):
                     errors.append(f"{ref}: unknown {field} '{k[field]}'")
             urls = [k["url"], k["source"], k.get("hub", "https://")]
             errors += [f"{ref}: '{u}' is not an https address" for u in urls if not u.startswith("https://")]
+    for c in cfg["collections"]:
+        for r in c.get("also", []):
+            if r not in refs or r.startswith(c["id"] + "/"):
+                errors.append(f"collection {c['id']}: 'also' needs a course from another collection, not '{r}'")
     for p in cfg["paths"]:
         errors += [f"path {p['role']}: there is no course '{s}'" for s in p["steps"] if s not in refs]
     return errors
+
+
+def listed(cfg, cat, c):
+    """(home collection, course) pairs shown in a collection: its own, then those under 'also' in sources.json."""
+    by_ref = {f"{h['id']}/{k['id']}": (h, k) for h in cat["collections"] for k in h["courses"]}
+    also = next((x.get("also", []) for x in cfg["collections"] if x["id"] == c["id"]), [])
+    return [(c, k) for k in c["courses"]] + [by_ref[r] for r in also]
 
 
 def vendor(k):
@@ -102,8 +113,8 @@ def home(cfg, cat):
             shelves += section(t, f'<div class="shelf">{"".join(card(c, k, "") for c, k in ps)}</div>', aside=more)
 
     collections = '<ul class="cols">' + "".join(
-        f'<li><a href="collections/{E(c["id"])}/"><b>{E(c["short"])}</b><span class="d mute">{E(", ".join(k["title"] for k in c["courses"]))}</span>'
-        f'<span>{plural(len(c["courses"]), "course")}</span></a></li>' for c in cat["collections"]) + "</ul>"
+        f'<li><a href="collections/{E(c["id"])}/"><b>{E(c["short"])}</b><span class="d mute">{E(", ".join(k["title"] for _, k in listed(cfg, cat, c)))}</span>'
+        f'<span>{plural(len(listed(cfg, cat, c)), "course")}</span></a></li>' for c in cat["collections"]) + "</ul>"
     paths = '<div style="border-top:1.5px solid var(--ink)">' + "".join(
         f'<div class="path"><h3>{E(p["role"])}</h3><ol>'
         + "".join(f'<li>{i}. <a href="courses/{E(s)}/">{E(by_ref[s][1]["title"])}</a></li>' for i, s in enumerate(p["steps"], 1))
@@ -130,14 +141,14 @@ def home(cfg, cat):
             + '</div><script type="application/json" id="search-index">' + json.dumps(index, ensure_ascii=False).replace("<", "\\u003c") + "</script>")
 
 
-def collection(c):
-    lessons, questions = sum(k["lessons"] for k in c["courses"]), sum(k["questions"] for k in c["courses"])
-    totals = " · ".join(x for x in (plural(len(c["courses"]), "course"), lessons and plural(lessons, "lesson"), questions and plural(questions, "question")) if x)
+def collection(c, shown):
+    lessons, questions = sum(k["lessons"] for _, k in shown), sum(k["questions"] for _, k in shown)
+    totals = " · ".join(x for x in (plural(len(shown), "course"), lessons and plural(lessons, "lesson"), questions and plural(questions, "question")) if x)
     links = [f'<a href="{E(r)}">{E(r.rsplit("/", 1)[1])} on GitHub</a>' for r in c["repos"]]
     if c.get("hub"):
         links.append(f'<a href="{E(c["hub"])}">Collection site</a>')
     return (f'<nav class="crumb" aria-label="Breadcrumb"><a href="../../">Home</a> › {E(c["short"])}</nav><h1>{E(c["title"])}</h1><p class="lead">{E(totals)}</p>'
-            f'<p>{" · ".join(links)}</p><section style="margin-top:28px"><div class="grid">{"".join(card(c, k, "../../") for k in c["courses"])}</div></section>')
+            f'<p>{" · ".join(links)}</p><section style="margin-top:28px"><div class="grid">{"".join(card(h, k, "../../") for h, k in shown)}</div></section>')
 
 
 def course(c, k):
@@ -181,7 +192,8 @@ def render(cfg, cat):
     out = {"index.html": make("index.html", name, "Free courses in data, machine learning and AI engineering: certification trainers with short lessons, quizzes and mock exams, and hands-on projects.", home(cfg, cat))}
     for c in cat["collections"]:
         path = f"collections/{c['id']}/index.html"
-        out[path] = make(path, f"{c['title']} · {name}", f"{c['title']}: {', '.join(k['title'] for k in c['courses'])}.", collection(c))
+        shown = listed(cfg, cat, c)
+        out[path] = make(path, f"{c['title']} · {name}", f"{c['title']}: {', '.join(k['title'] for _, k in shown)}.", collection(c, shown))
         for k in c["courses"]:
             path = f"courses/{c['id']}/{k['id']}/index.html"
             out[path] = make(path, f"{k['title']} · {name}", k["summary"], course({**c, "owner": cfg["owner"]}, k))

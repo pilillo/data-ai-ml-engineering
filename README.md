@@ -56,6 +56,10 @@ Add a collection to `sources.json`:
 
 The repository must be public, belong to the same account and be published with GitHub Pages.
 
+### A course in a second collection
+
+Every course has one home collection, the one of its repository. To show it in another one too, add its reference there: `"also": ["llm/agentic-red-teaming"]`. It keeps a single page.
+
 A course without a `course.json` is listed by hand under `declared`: see the Kafka and agents entries.
 
 ## Test

@@ -88,7 +88,13 @@ for (const p of pages) {
     if (u.hash) assert(fs.readFileSync(file, "utf8").includes(`id=${u.hash.slice(1)}`), `${p}: no section ${u.hash}`);
   }
 }
-for (const c of cat.collections) assert.equal(open(`collections/${c.id}/`).document.querySelectorAll(".card").length, c.courses.length);
+for (const c of cat.collections) {
+  const also = cfg.collections.find(x => x.id === c.id).also || [];
+  const want = [...c.courses.map(k => `${c.id}/${k.id}`), ...also];
+  assert.deepEqual([...open(`collections/${c.id}/`).document.querySelectorAll(".card")].map(e => e.dataset.ref), want, c.id);
+  const row = open("").document.querySelector(`#collections a[href="collections/${c.id}/"]`).textContent;
+  assert(row.endsWith(`${want.length} course${want.length === 1 ? "" : "s"}`), row);
+}
 for (const x of all) {
   const d = open(`courses/${x.ref}/`).document;
   assert.equal(d.querySelector("h1").textContent, x.title);

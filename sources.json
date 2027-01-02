@@ -5,7 +5,7 @@
   "repo": "https://github.com/pilillo/data-ai-ml-engineering",
   "skill_repo": "pilillo/sprint-trainer",
   "topics": ["Data Engineering", "Streaming", "Machine Learning", "LLMs & GenAI", "Agents", "Cloud", "Governance & Security"],
-  "roles": ["Data Engineer", "ML Engineer", "AI Engineer", "AI Governance"],
+  "roles": ["Data Engineer", "ML Engineer", "AI Engineer", "AI Security", "AI Governance"],
   "levels": ["Beginner", "Intermediate", "Advanced"],
   "types": ["Certification", "Skill", "Hands-on"],
   "collections": [
@@ -110,7 +110,8 @@
     {
       "id": "governance",
       "short": "Governance",
-      "title": "AI governance and security certifications",
+      "title": "AI governance and security",
+      "also": ["llm/agentic-red-teaming"],
       "repos": ["governance-certs"],
       "defaults": {
         "vendor": "Multiple",
@@ -130,7 +131,7 @@
           "title": "AI security",
           "summary": "Threats to AI systems and the controls that stop them, for four certifications.",
           "level": "Intermediate",
-          "roles": ["AI Governance", "AI Engineer"]
+          "roles": ["AI Security", "AI Governance", "AI Engineer"]
         }
       }
     },
@@ -250,7 +251,17 @@
           "level": "Intermediate",
           "vendor": "Open source",
           "topics": ["LLMs & GenAI", "Agents", "Governance & Security"],
-          "roles": ["AI Engineer"]
+          "roles": ["AI Engineer", "AI Security"]
+        },
+        "llm-courses/red-teaming": {
+          "id": "agentic-red-teaming",
+          "title": "Agentic AI Red Teaming & Offensive Security",
+          "summary": "Attack AI agents with permission: prompt injection, jailbreaks, RAG and memory poisoning, tool misuse and multi-agent attacks, with garak, PyRIT and Promptfoo.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents", "Governance & Security"],
+          "roles": ["AI Security", "AI Engineer"]
         }
       },
       "declared": [
@@ -277,6 +288,7 @@
       "id": "agents",
       "short": "Agents",
       "title": "LLM agents",
+      "also": ["llm/agentic-red-teaming"],
       "repos": ["agentic-tutorial"],
       "declared": [
         {
