@@ -3783,6 +3783,167 @@
      ]
     },
     {
+     "id": "mcp-agent-identity-security",
+     "title": "MCP & Agent Identity Security",
+     "summary": "Secure MCP servers and agent identities: OAuth, tokens, scopes, delegation, sandboxes, approval gates, supply chain and gateways.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents",
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Security",
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/mcp-security/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/mcp-security",
+     "repo": "llm-courses",
+     "storage_key": "llm-mcp-security-trainer-v1",
+     "lessons": 21,
+     "questions": 182,
+     "syllabus": [
+      {
+       "name": "MCP and its attack surface",
+       "weight": 17,
+       "lessons": [
+        {
+         "id": "works",
+         "title": "How MCP works",
+         "minutes": 4
+        },
+        {
+         "id": "transports",
+         "title": "Local and remote servers",
+         "minutes": 4
+        },
+        {
+         "id": "boundaries",
+         "title": "Trust boundaries",
+         "minutes": 4
+        },
+        {
+         "id": "threats",
+         "title": "The threat map",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Identity and authorization",
+       "weight": 33,
+       "lessons": [
+        {
+         "id": "oauth",
+         "title": "OAuth for MCP",
+         "minutes": 5
+        },
+        {
+         "id": "tokens",
+         "title": "Tokens for one server only",
+         "minutes": 5
+        },
+        {
+         "id": "consent",
+         "title": "Client registration and consent",
+         "minutes": 5
+        },
+        {
+         "id": "scopes",
+         "title": "Scopes and step-up",
+         "minutes": 5
+        },
+        {
+         "id": "nhi",
+         "title": "Non-human identities",
+         "minutes": 5
+        },
+        {
+         "id": "expire",
+         "title": "Credentials that expire",
+         "minutes": 5
+        },
+        {
+         "id": "behalf",
+         "title": "On whose behalf?",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Containing execution",
+       "weight": 33,
+       "lessons": [
+        {
+         "id": "least",
+         "title": "Least privilege for tools",
+         "minutes": 5
+        },
+        {
+         "id": "server",
+         "title": "Writing a safe server",
+         "minutes": 5
+        },
+        {
+         "id": "containers",
+         "title": "Containers",
+         "minutes": 5
+        },
+        {
+         "id": "walls",
+         "title": "MicroVMs, gVisor and WebAssembly",
+         "minutes": 5
+        },
+        {
+         "id": "doors",
+         "title": "Files, network and secrets",
+         "minutes": 5
+        },
+        {
+         "id": "approval",
+         "title": "Approval gates",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Supply chain and operations",
+       "weight": 17,
+       "lessons": [
+        {
+         "id": "vetting",
+         "title": "Vetting a server",
+         "minutes": 5
+        },
+        {
+         "id": "poisoned",
+         "title": "Poisoned and changing tools",
+         "minutes": 5
+        },
+        {
+         "id": "gateways",
+         "title": "Registries and gateways",
+         "minutes": 5
+        },
+        {
+         "id": "incidents",
+         "title": "Logging and incident response",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "LLM Tuning Playground",
      "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
      "type": "Hands-on",

@@ -111,7 +111,7 @@
       "id": "governance",
       "short": "Governance",
       "title": "AI governance and security",
-      "also": ["llm/agentic-red-teaming"],
+      "also": ["llm/agentic-red-teaming", "llm/mcp-agent-identity-security"],
       "repos": ["governance-certs"],
       "defaults": {
         "vendor": "Multiple",
@@ -262,6 +262,16 @@
           "vendor": "Open source",
           "topics": ["Agents", "Governance & Security"],
           "roles": ["AI Security", "AI Engineer"]
+        },
+        "llm-courses/mcp-security": {
+          "id": "mcp-agent-identity-security",
+          "title": "MCP & Agent Identity Security",
+          "summary": "Secure MCP servers and agent identities: OAuth, tokens, scopes, delegation, sandboxes, approval gates, supply chain and gateways.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents", "Governance & Security"],
+          "roles": ["AI Security", "AI Engineer"]
         }
       },
       "declared": [
@@ -288,7 +298,7 @@
       "id": "agents",
       "short": "Agents",
       "title": "LLM agents",
-      "also": ["llm/agentic-red-teaming"],
+      "also": ["llm/agentic-red-teaming", "llm/mcp-agent-identity-security"],
       "repos": ["agentic-tutorial"],
       "courses": {
         "agentic-tutorial/courses/how-agents-work": {
@@ -394,6 +404,10 @@
     {
       "role": "AI Engineer",
       "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/how-agents-work", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+    },
+    {
+      "role": "AI Security Engineer",
+      "steps": ["agents/book", "governance/ai-security", "llm/ai-guardrails", "llm/agentic-red-teaming", "llm/mcp-agent-identity-security", "llm/llm-evaluation", "governance/ai-act"]
     },
     {
       "role": "AI Governance",
