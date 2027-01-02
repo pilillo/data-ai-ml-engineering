@@ -3459,6 +3459,162 @@
      ]
     },
     {
+     "id": "ai-guardrails",
+     "title": "AI guardrails",
+     "summary": "Build guardrails for LLM applications and agents: policies, classifiers, judges, personal data, injection defences, tool control and failure handling.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI",
+      "Agents",
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/guardrails/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/guardrails",
+     "repo": "llm-courses",
+     "storage_key": "llm-guardrails-trainer-v1",
+     "lessons": 20,
+     "questions": 171,
+     "syllabus": [
+      {
+       "name": "Foundations",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "what",
+         "title": "What guardrails do",
+         "minutes": 4
+        },
+        {
+         "id": "hard",
+         "title": "Likely checks and hard limits",
+         "minutes": 4
+        },
+        {
+         "id": "policy",
+         "title": "From risk to a written policy",
+         "minutes": 4
+        },
+        {
+         "id": "placement",
+         "title": "Where checks go",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Techniques",
+       "weight": 35,
+       "lessons": [
+        {
+         "id": "rules",
+         "title": "Rules, lists and limits",
+         "minutes": 4
+        },
+        {
+         "id": "schema",
+         "title": "Schemas and safe output",
+         "minutes": 5
+        },
+        {
+         "id": "classify",
+         "title": "Safety classifiers",
+         "minutes": 5
+        },
+        {
+         "id": "judge",
+         "title": "A model as the judge",
+         "minutes": 4
+        },
+        {
+         "id": "pii",
+         "title": "Personal data",
+         "minutes": 5
+        },
+        {
+         "id": "topics",
+         "title": "Staying on topic",
+         "minutes": 3
+        },
+        {
+         "id": "grounding",
+         "title": "Grounded answers",
+         "minutes": 4
+        },
+        {
+         "id": "inject",
+         "title": "Defending against prompt injection",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Agents",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "tools",
+         "title": "Guarding tool calls",
+         "minutes": 5
+        },
+        {
+         "id": "patterns",
+         "title": "Agent designs that contain injection",
+         "minutes": 5
+        },
+        {
+         "id": "approval",
+         "title": "Approval and sandboxes",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "In production",
+       "weight": 25,
+       "lessons": [
+        {
+         "id": "threshold",
+         "title": "Thresholds and over-blocking",
+         "minutes": 5
+        },
+        {
+         "id": "latency",
+         "title": "Latency and streaming",
+         "minutes": 5
+        },
+        {
+         "id": "failure",
+         "title": "When the check itself fails",
+         "minutes": 4
+        },
+        {
+         "id": "testing",
+         "title": "Testing guardrails",
+         "minutes": 5
+        },
+        {
+         "id": "monitor",
+         "title": "Running guardrails in production",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "LLM Tuning Playground",
      "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
      "type": "Hands-on",

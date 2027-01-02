@@ -241,6 +241,16 @@
           "vendor": "Open source",
           "topics": ["LLMs & GenAI"],
           "roles": ["ML Engineer", "AI Engineer"]
+        },
+        "llm-courses/guardrails": {
+          "id": "ai-guardrails",
+          "title": "AI guardrails",
+          "summary": "Build guardrails for LLM applications and agents: policies, classifiers, judges, personal data, injection defences, tool control and failure handling.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI", "Agents", "Governance & Security"],
+          "roles": ["AI Engineer"]
         }
       },
       "declared": [
@@ -319,7 +329,7 @@
     },
     {
       "role": "AI Engineer",
-      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/book", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/book", "llm/ai-guardrails", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
     },
     {
       "role": "AI Governance",
