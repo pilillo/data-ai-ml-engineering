@@ -208,11 +208,11 @@
     },
     {
       "id": "llm",
-      "short": "LLM tuning",
-      "title": "LLM fine-tuning",
-      "repos": ["llm-tuning-playground"],
+      "short": "LLMs",
+      "title": "Large language models",
+      "repos": ["llm-courses", "llm-tuning-playground"],
       "courses": {
-        "llm-tuning-playground/trainer": {
+        "llm-courses/fine-tuning": {
           "id": "llm-fine-tuning",
           "title": "LLM fine-tuning",
           "summary": "SFT, DPO and GRPO with LoRA and QLoRA: which method to use, how to run it and how to evaluate it.",
@@ -220,8 +220,27 @@
           "level": "Intermediate",
           "vendor": "Open source",
           "topics": ["LLMs & GenAI"],
-          "roles": ["AI Engineer"],
-          "url": "https://pilillo.github.io/llm-tuning-playground/"
+          "roles": ["AI Engineer"]
+        },
+        "llm-courses/evaluation": {
+          "id": "llm-evaluation",
+          "title": "LLM and agent evaluation",
+          "summary": "Measure whether language models and agents work: test sets, graders, statistics, model judges, RAG and agent trials.",
+          "type": "Skill",
+          "level": "Beginner",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI", "Agents"],
+          "roles": ["AI Engineer", "ML Engineer"]
+        },
+        "llm-courses/serving": {
+          "id": "llm-serving",
+          "title": "LLM serving",
+          "summary": "How language models are served: GPU memory, batching, KV cache, quantization, benchmarking and scaling.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI"],
+          "roles": ["ML Engineer", "AI Engineer"]
         }
       },
       "declared": [
@@ -300,7 +319,7 @@
     },
     {
       "role": "AI Engineer",
-      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "agents/book", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/book", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
     },
     {
       "role": "AI Governance",

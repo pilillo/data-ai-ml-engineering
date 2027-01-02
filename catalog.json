@@ -2992,9 +2992,10 @@
   },
   {
    "id": "llm",
-   "short": "LLM tuning",
-   "title": "LLM fine-tuning",
+   "short": "LLMs",
+   "title": "Large language models",
    "repos": [
+    "https://github.com/pilillo/llm-courses",
     "https://github.com/pilillo/llm-tuning-playground"
    ],
    "courses": [
@@ -3019,9 +3020,9 @@
        "minutes": 40
       }
      ],
-     "url": "https://pilillo.github.io/llm-tuning-playground/",
-     "source": "https://github.com/pilillo/llm-tuning-playground/tree/HEAD/trainer",
-     "repo": "llm-tuning-playground",
+     "url": "https://pilillo.github.io/llm-courses/fine-tuning/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/fine-tuning",
+     "repo": "llm-courses",
      "storage_key": "llm-finetuning-trainer-v1",
      "lessons": 19,
      "questions": 156,
@@ -3148,6 +3149,316 @@
      ]
     },
     {
+     "id": "llm-evaluation",
+     "title": "LLM and agent evaluation",
+     "summary": "Measure whether language models and agents work: test sets, graders, statistics, model judges, RAG and agent trials.",
+     "type": "Skill",
+     "level": "Beginner",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI",
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer",
+      "ML Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/evaluation/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/evaluation",
+     "repo": "llm-courses",
+     "storage_key": "llm-eval-trainer-v1",
+     "lessons": 15,
+     "questions": 182,
+     "syllabus": [
+      {
+       "name": "Evaluation basics",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "why",
+         "title": "Why evaluate",
+         "minutes": 4
+        },
+        {
+         "id": "testsets",
+         "title": "Building test sets",
+         "minutes": 4
+        },
+        {
+         "id": "scoring",
+         "title": "Scoring with code",
+         "minutes": 4
+        },
+        {
+         "id": "stats",
+         "title": "Uncertainty and variation",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Judging output",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "human",
+         "title": "Human review and rubrics",
+         "minutes": 4
+        },
+        {
+         "id": "judge",
+         "title": "A model as judge",
+         "minutes": 4
+        },
+        {
+         "id": "bias",
+         "title": "Judge biases",
+         "minutes": 4
+        },
+        {
+         "id": "rag",
+         "title": "Evaluating RAG",
+         "minutes": 4
+        },
+        {
+         "id": "bench",
+         "title": "Benchmarks and their limits",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Agents",
+       "weight": 28,
+       "lessons": [
+        {
+         "id": "success",
+         "title": "Agents: tasks and outcomes",
+         "minutes": 4
+        },
+        {
+         "id": "traces",
+         "title": "Tool calls and transcripts",
+         "minutes": 4
+        },
+        {
+         "id": "reliability",
+         "title": "Reliability, cost and latency",
+         "minutes": 4
+        },
+        {
+         "id": "safety",
+         "title": "Safety and prompt injection",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "In production",
+       "weight": 12,
+       "lessons": [
+        {
+         "id": "regression",
+         "title": "Checking a change",
+         "minutes": 4
+        },
+        {
+         "id": "monitoring",
+         "title": "Evaluation in production",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "llm-serving",
+     "title": "LLM serving",
+     "summary": "How language models are served: GPU memory, batching, KV cache, quantization, benchmarking and scaling.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI"
+     ],
+     "roles": [
+      "ML Engineer",
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/serving/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/serving",
+     "repo": "llm-courses",
+     "storage_key": "llm-serving-trainer-v1",
+     "lessons": 26,
+     "questions": 195,
+     "syllabus": [
+      {
+       "name": "Foundations",
+       "weight": 25,
+       "lessons": [
+        {
+         "id": "request",
+         "title": "The life of a request",
+         "minutes": 4
+        },
+        {
+         "id": "forward",
+         "title": "The forward pass",
+         "minutes": 4
+        },
+        {
+         "id": "gpu",
+         "title": "GPU hardware",
+         "minutes": 4
+        },
+        {
+         "id": "memory",
+         "title": "Planning GPU memory",
+         "minutes": 4
+        },
+        {
+         "id": "bounds",
+         "title": "Compute-bound or memory-bound",
+         "minutes": 4
+        },
+        {
+         "id": "estimates",
+         "title": "Back-of-envelope estimates",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "The serving engine",
+       "weight": 45,
+       "lessons": [
+        {
+         "id": "kvcache",
+         "title": "The KV cache",
+         "minutes": 4
+        },
+        {
+         "id": "paged",
+         "title": "PagedAttention",
+         "minutes": 4
+        },
+        {
+         "id": "batching",
+         "title": "Continuous batching",
+         "minutes": 4
+        },
+        {
+         "id": "chunked",
+         "title": "Chunked prefill",
+         "minutes": 4
+        },
+        {
+         "id": "prefix",
+         "title": "Prefix caching",
+         "minutes": 4
+        },
+        {
+         "id": "longctx",
+         "title": "Long contexts",
+         "minutes": 4
+        },
+        {
+         "id": "sampling",
+         "title": "Choosing the next token",
+         "minutes": 4
+        },
+        {
+         "id": "speculative",
+         "title": "Speculative decoding",
+         "minutes": 4
+        },
+        {
+         "id": "quant",
+         "title": "Quantization basics",
+         "minutes": 4
+        },
+        {
+         "id": "quantmethods",
+         "title": "Quantization methods",
+         "minutes": 4
+        },
+        {
+         "id": "attention",
+         "title": "Faster attention kernels",
+         "minutes": 4
+        },
+        {
+         "id": "compile",
+         "title": "Graphs and compilation",
+         "minutes": 4
+        }
+       ]
+      },
+      {
+       "name": "Running in production",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "metrics",
+         "title": "Latency and throughput metrics",
+         "minutes": 4
+        },
+        {
+         "id": "benchmark",
+         "title": "Benchmarking honestly",
+         "minutes": 4
+        },
+        {
+         "id": "tppp",
+         "title": "Tensor and pipeline parallelism",
+         "minutes": 4
+        },
+        {
+         "id": "dpep",
+         "title": "Data and expert parallelism",
+         "minutes": 4
+        },
+        {
+         "id": "pd",
+         "title": "Disaggregating prefill and decode",
+         "minutes": 4
+        },
+        {
+         "id": "routing",
+         "title": "Routing across replicas",
+         "minutes": 4
+        },
+        {
+         "id": "cost",
+         "title": "Cost per token and SLOs",
+         "minutes": 4
+        },
+        {
+         "id": "control",
+         "title": "Operating the fleet",
+         "minutes": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "LLM Tuning Playground",
      "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
      "type": "Hands-on",
@@ -3197,7 +3508,8 @@
      ],
      "facts": "Code and configs"
     }
-   ]
+   ],
+   "hub": "https://pilillo.github.io/llm-courses/"
   },
   {
    "id": "agents",
