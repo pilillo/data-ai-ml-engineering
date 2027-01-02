@@ -290,6 +290,58 @@
       "title": "LLM agents",
       "also": ["llm/agentic-red-teaming"],
       "repos": ["agentic-tutorial"],
+      "courses": {
+        "agentic-tutorial/courses/how-agents-work": {
+          "id": "how-agents-work",
+          "title": "How LLM agents work",
+          "summary": "The agent loop from scratch, then context, tools and approval, multi-agent patterns, deployment, state and how to choose a framework.",
+          "type": "Skill",
+          "level": "Beginner",
+          "vendor": "Open source",
+          "topics": ["Agents"],
+          "roles": ["AI Engineer"]
+        },
+        "agentic-tutorial/courses/pydantic-ai": {
+          "id": "pydantic-ai",
+          "title": "Agents with PydanticAI",
+          "summary": "An agent as a typed function in your service: tools, structured output, guardrails, memory, RAG and evals, with lab code.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents"],
+          "roles": ["AI Engineer"]
+        },
+        "agentic-tutorial/courses/langgraph": {
+          "id": "langgraph",
+          "title": "Agent workflows with LangGraph",
+          "summary": "Agents as graphs with saved state: checkpoints, human approval, time travel and durable side effects, with lab code.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["Agents"],
+          "roles": ["AI Engineer"]
+        },
+        "agentic-tutorial/courses/flink-agents": {
+          "id": "flink-agents",
+          "title": "Streaming agents with Flink Agents",
+          "summary": "Agents as a step in a data stream: a Flink primer, per-key memory, durable execution and windows, with lab code.",
+          "type": "Skill",
+          "level": "Advanced",
+          "vendor": "Open source",
+          "topics": ["Agents", "Streaming"],
+          "roles": ["AI Engineer", "Data Engineer"]
+        },
+        "agentic-tutorial/courses/production": {
+          "id": "production",
+          "title": "Agents in production",
+          "summary": "Replay, untrusted input, failures, time and cost, then traces, error analysis, model judges and pass rates.",
+          "type": "Skill",
+          "level": "Advanced",
+          "vendor": "Open source",
+          "topics": ["Agents", "Governance & Security"],
+          "roles": ["AI Engineer"]
+        }
+      },
       "declared": [
         {
           "id": "book",
@@ -310,7 +362,7 @@
         },
         {
           "id": "agents",
-          "title": "Agents sprint trainer",
+          "title": "Agents: all practice questions",
           "summary": "Practice questions on every part of the agents book, each linked to the chapter it comes from.",
           "type": "Skill",
           "level": "Intermediate",
@@ -341,7 +393,7 @@
     },
     {
       "role": "AI Engineer",
-      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/book", "llm/ai-guardrails", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/how-agents-work", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
     },
     {
       "role": "AI Governance",

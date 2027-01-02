@@ -3844,6 +3844,720 @@
    ],
    "courses": [
     {
+     "id": "how-agents-work",
+     "title": "How LLM agents work",
+     "summary": "The agent loop from scratch, then context, tools and approval, multi-agent patterns, deployment, state and how to choose a framework.",
+     "type": "Skill",
+     "level": "Beginner",
+     "vendor": "Open source",
+     "topics": [
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/how-agents-work/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/how-agents-work",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-how-agents-work-v1",
+     "lessons": 25,
+     "questions": 113,
+     "syllabus": [
+      {
+       "name": "The agent loop",
+       "weight": 35,
+       "lessons": [
+        {
+         "id": "introduction",
+         "title": "Introduction",
+         "minutes": 4
+        },
+        {
+         "id": "agent-harness-1",
+         "title": "The agent loop: how an agent works",
+         "minutes": 7
+        },
+        {
+         "id": "agent-harness-2",
+         "title": "Tools, the API and one full step",
+         "minutes": 6
+        },
+        {
+         "id": "agent-harness-3",
+         "title": "Inside a step, and when to stop",
+         "minutes": 6
+        },
+        {
+         "id": "agent-harness-4",
+         "title": "Run the loop on a real model",
+         "minutes": 3
+        },
+        {
+         "id": "agent-context",
+         "title": "Context: the scratchpad and its budgets",
+         "minutes": 8
+        },
+        {
+         "id": "agent-or-not",
+         "title": "Do you need an agent?",
+         "minutes": 7
+        }
+       ]
+      },
+      {
+       "name": "Control and multi-agent design",
+       "weight": 25,
+       "lessons": [
+        {
+         "id": "agent-control-1",
+         "title": "Asking a person before an agent acts",
+         "minutes": 4
+        },
+        {
+         "id": "agent-control-2",
+         "title": "Sandboxed code, and tools over MCP",
+         "minutes": 6
+        },
+        {
+         "id": "shared-tools",
+         "title": "Sharing tools between agents",
+         "minutes": 6
+        },
+        {
+         "id": "sandboxes",
+         "title": "Sandboxes for agents",
+         "minutes": 6
+        },
+        {
+         "id": "multi-agent-1",
+         "title": "Multi-agent patterns: which and why",
+         "minutes": 5
+        },
+        {
+         "id": "multi-agent-2",
+         "title": "Building the patterns on the loop",
+         "minutes": 5
+        },
+        {
+         "id": "multi-agent-3",
+         "title": "What multi-agent runs really do",
+         "minutes": 7
+        }
+       ]
+      },
+      {
+       "name": "Deployment and state",
+       "weight": 22,
+       "lessons": [
+        {
+         "id": "deployment-patterns-1",
+         "title": "What starts an agent, and who waits",
+         "minutes": 5
+        },
+        {
+         "id": "deployment-patterns-2",
+         "title": "Workers, cascades and scaling",
+         "minutes": 5
+        },
+        {
+         "id": "architecture-1",
+         "title": "Stateless and stateful agents",
+         "minutes": 4
+        },
+        {
+         "id": "architecture-2",
+         "title": "Why Flink keeps state locally, and four ways to handle it",
+         "minutes": 5
+        },
+        {
+         "id": "architecture-3",
+         "title": "What the frameworks offer, and what limits you",
+         "minutes": 8
+        }
+       ]
+      },
+      {
+       "name": "Choosing a framework",
+       "weight": 18,
+       "lessons": [
+        {
+         "id": "frameworks",
+         "title": "What each framework provides",
+         "minutes": 8
+        },
+        {
+         "id": "managed-platforms",
+         "title": "Managed agent platforms",
+         "minutes": 7
+        },
+        {
+         "id": "cloud-sdks-1",
+         "title": "The clouds' own SDKs: agents, tools and output",
+         "minutes": 8
+        },
+        {
+         "id": "cloud-sdks-2",
+         "title": "The clouds' own SDKs: memory, handoffs and approval",
+         "minutes": 10
+        },
+        {
+         "id": "cloud-sdks-3",
+         "title": "The clouds' own SDKs: deploying",
+         "minutes": 8
+        },
+        {
+         "id": "pipeline",
+         "title": "The pipeline: three frameworks, three stages",
+         "minutes": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pydantic-ai",
+     "title": "Agents with PydanticAI",
+     "summary": "An agent as a typed function in your service: tools, structured output, guardrails, memory, RAG and evals, with lab code.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/pydantic-ai/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/pydantic-ai",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-pydantic-ai-v1",
+     "lessons": 19,
+     "questions": 37,
+     "syllabus": [
+      {
+       "name": "Building blocks",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "quickstart",
+         "title": "PydanticAI in 5 minutes",
+         "minutes": 4
+        },
+        {
+         "id": "hello-agent",
+         "title": "Your first agent",
+         "minutes": 3
+        },
+        {
+         "id": "structured-output",
+         "title": "Structured output",
+         "minutes": 3
+        },
+        {
+         "id": "tools",
+         "title": "Tools",
+         "minutes": 5
+        },
+        {
+         "id": "dependencies",
+         "title": "Dependencies and RunContext",
+         "minutes": 3
+        },
+        {
+         "id": "retries-and-validation",
+         "title": "Retries and validation",
+         "minutes": 3
+        },
+        {
+         "id": "chat-and-streaming",
+         "title": "Conversations and streaming",
+         "minutes": 3
+        },
+        {
+         "id": "multi-agent",
+         "title": "Multiple agents",
+         "minutes": 3
+        },
+        {
+         "id": "testing",
+         "title": "Testing agents without an LLM",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Applications and guardrails",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "extraction",
+         "title": "Structured extraction from messy input",
+         "minutes": 4
+        },
+        {
+         "id": "routing",
+         "title": "Routing",
+         "minutes": 3
+        },
+        {
+         "id": "guardrails",
+         "title": "Input and output guardrails",
+         "minutes": 4
+        },
+        {
+         "id": "tool-permissions",
+         "title": "Tool permissions and human approval",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Memory and retrieval",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "short-term-memory",
+         "title": "Short-term memory",
+         "minutes": 4
+        },
+        {
+         "id": "long-term-memory",
+         "title": "Long-term memory",
+         "minutes": 4
+        },
+        {
+         "id": "rag",
+         "title": "Retrieval (RAG) with checked citations",
+         "minutes": 6
+        }
+       ]
+      },
+      {
+       "name": "Evaluating and shipping",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "evals",
+         "title": "Evals",
+         "minutes": 5
+        },
+        {
+         "id": "oncall",
+         "title": "The on-call assistant",
+         "minutes": 7
+        },
+        {
+         "id": "deploying",
+         "title": "Deploying PydanticAI agents",
+         "minutes": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "langgraph",
+     "title": "Agent workflows with LangGraph",
+     "summary": "Agents as graphs with saved state: checkpoints, human approval, time travel and durable side effects, with lab code.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "Agents"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/langgraph/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/langgraph",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-langgraph-v1",
+     "lessons": 16,
+     "questions": 22,
+     "syllabus": [
+      {
+       "name": "Graphs and agents",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "getting-started",
+         "title": "Getting started",
+         "minutes": 3
+        },
+        {
+         "id": "graph-basics",
+         "title": "Graph basics",
+         "minutes": 3
+        },
+        {
+         "id": "state-and-reducers",
+         "title": "State and reducers",
+         "minutes": 3
+        },
+        {
+         "id": "llm-structured",
+         "title": "A model node and structured output",
+         "minutes": 3
+        },
+        {
+         "id": "tools",
+         "title": "Tools",
+         "minutes": 3
+        },
+        {
+         "id": "routing",
+         "title": "Routing",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Persistence and recovery",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "checkpointers",
+         "title": "Checkpointers and threads",
+         "minutes": 5
+        },
+        {
+         "id": "human-in-the-loop",
+         "title": "Human in the loop",
+         "minutes": 5
+        },
+        {
+         "id": "time-travel",
+         "title": "Time travel",
+         "minutes": 3
+        },
+        {
+         "id": "durable-side-effects",
+         "title": "Durable side effects",
+         "minutes": 5
+        },
+        {
+         "id": "long-term-memory",
+         "title": "Long-term memory",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Bigger workflows, tested",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "fan-out",
+         "title": "Fan-out",
+         "minutes": 3
+        },
+        {
+         "id": "subgraphs-and-supervisor",
+         "title": "Subgraphs and a supervisor",
+         "minutes": 5
+        },
+        {
+         "id": "streaming",
+         "title": "Streaming",
+         "minutes": 3
+        },
+        {
+         "id": "testing",
+         "title": "Testing",
+         "minutes": 3
+        },
+        {
+         "id": "incident-response",
+         "title": "Putting it together: the incident-response workflow",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "flink-agents",
+     "title": "Streaming agents with Flink Agents",
+     "summary": "Agents as a step in a data stream: a Flink primer, per-key memory, durable execution and windows, with lab code.",
+     "type": "Skill",
+     "level": "Advanced",
+     "vendor": "Open source",
+     "topics": [
+      "Agents",
+      "Streaming"
+     ],
+     "roles": [
+      "AI Engineer",
+      "Data Engineer"
+     ],
+     "exams": [],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/flink-agents/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/flink-agents",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-flink-agents-v1",
+     "lessons": 18,
+     "questions": 25,
+     "syllabus": [
+      {
+       "name": "Flink and the building blocks",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "getting-started",
+         "title": "Getting started",
+         "minutes": 3
+        },
+        {
+         "id": "flink-in-brief",
+         "title": "How Flink runs a job",
+         "minutes": 6
+        },
+        {
+         "id": "workflow-agent",
+         "title": "A Workflow Agent",
+         "minutes": 4
+        },
+        {
+         "id": "chat-models-and-prompts",
+         "title": "Chat models and prompts",
+         "minutes": 4
+        },
+        {
+         "id": "structured-output",
+         "title": "Structured output",
+         "minutes": 3
+        },
+        {
+         "id": "tools",
+         "title": "Tools",
+         "minutes": 4
+        },
+        {
+         "id": "react-agent",
+         "title": "The prebuilt ReAct agent",
+         "minutes": 3
+        },
+        {
+         "id": "events-and-branching",
+         "title": "Events and branching",
+         "minutes": 3
+        }
+       ]
+      },
+      {
+       "name": "Memory, durability and operation",
+       "weight": null,
+       "lessons": [
+        {
+         "id": "memory-1",
+         "title": "Memory",
+         "minutes": 3
+        },
+        {
+         "id": "memory-2",
+         "title": "Long-term memory, and where state lives",
+         "minutes": 7
+        },
+        {
+         "id": "retrieval",
+         "title": "Retrieval",
+         "minutes": 3
+        },
+        {
+         "id": "durable-execution",
+         "title": "Durable execution",
+         "minutes": 4
+        },
+        {
+         "id": "datastream-and-windows",
+         "title": "The agent inside a Flink job",
+         "minutes": 3
+        },
+        {
+         "id": "mcp",
+         "title": "MCP",
+         "minutes": 3
+        },
+        {
+         "id": "observability",
+         "title": "Observability",
+         "minutes": 3
+        },
+        {
+         "id": "testing",
+         "title": "Testing",
+         "minutes": 3
+        },
+        {
+         "id": "yaml-python-java",
+         "title": "YAML, Python and Java",
+         "minutes": 3
+        },
+        {
+         "id": "application",
+         "title": "Flink Agents: log incident triage",
+         "minutes": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "production",
+     "title": "Agents in production",
+     "summary": "Replay, untrusted input, failures, time and cost, then traces, error analysis, model judges and pass rates.",
+     "type": "Skill",
+     "level": "Advanced",
+     "vendor": "Open source",
+     "topics": [
+      "Agents",
+      "Governance & Security"
+     ],
+     "roles": [
+      "AI Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/agentic-tutorial/courses/production/",
+     "source": "https://github.com/pilillo/agentic-tutorial/tree/HEAD/courses/production",
+     "repo": "agentic-tutorial",
+     "storage_key": "agents-production-v1",
+     "lessons": 18,
+     "questions": 60,
+     "syllabus": [
+      {
+       "name": "Change and replay",
+       "weight": 20,
+       "lessons": [
+        {
+         "id": "production-concerns",
+         "title": "Running agents in production: what the framework doesn't solve",
+         "minutes": 3
+        },
+        {
+         "id": "change-and-replay-1",
+         "title": "Prompts, models and state change over time",
+         "minutes": 6
+        },
+        {
+         "id": "change-and-replay-2",
+         "title": "Replay, backfill and memory schemas",
+         "minutes": 6
+        }
+       ]
+      },
+      {
+       "name": "Security",
+       "weight": 23,
+       "lessons": [
+        {
+         "id": "untrusted-input-1",
+         "title": "Untrusted input with nobody watching",
+         "minutes": 9
+        },
+        {
+         "id": "untrusted-input-2",
+         "title": "Delegated rights, secrets and a red-team set",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Failures, time and cost",
+       "weight": 27,
+       "lessons": [
+        {
+         "id": "failures-and-backpressure-1",
+         "title": "Poison events, dead letters and retries",
+         "minutes": 8
+        },
+        {
+         "id": "failures-and-backpressure-2",
+         "title": "Backpressure, timeouts and side effects",
+         "minutes": 7
+        },
+        {
+         "id": "time-1",
+         "title": "Event time and processing time",
+         "minutes": 4
+        },
+        {
+         "id": "time-2",
+         "title": "Event time in Flink, and aggregating first",
+         "minutes": 7
+        },
+        {
+         "id": "observability-and-cost",
+         "title": "Observability and cost",
+         "minutes": 7
+        }
+       ]
+      },
+      {
+       "name": "Observability and evaluation",
+       "weight": 30,
+       "lessons": [
+        {
+         "id": "evals",
+         "title": "Evaluating agents nobody talks to",
+         "minutes": 8
+        },
+        {
+         "id": "observability-1",
+         "title": "Observing an agent: traces, tokens and cost",
+         "minutes": 6
+        },
+        {
+         "id": "observability-2",
+         "title": "Reading the traces of a real run",
+         "minutes": 3
+        },
+        {
+         "id": "error-analysis-1",
+         "title": "Error analysis: a dataset, runs and reading traces",
+         "minutes": 5
+        },
+        {
+         "id": "error-analysis-2",
+         "title": "A failure taxonomy and binary criteria",
+         "minutes": 4
+        },
+        {
+         "id": "error-analysis-3",
+         "title": "An LLM judge checked against a person, and pass rates",
+         "minutes": 4
+        },
+        {
+         "id": "error-analysis-4",
+         "title": "Let the score drive the agent",
+         "minutes": 9
+        },
+        {
+         "id": "related-work",
+         "title": "Related work: tools and research on evaluating agents",
+         "minutes": 7
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "Build LLM agents: the book",
      "summary": "Build one pipeline with PydanticAI, LangGraph and Flink Agents, on a local model with no API key.",
      "type": "Hands-on",
@@ -3883,7 +4597,7 @@
      "facts": "3 tracks with code"
     },
     {
-     "title": "Agents sprint trainer",
+     "title": "Agents: all practice questions",
      "summary": "Practice questions on every part of the agents book, each linked to the chapter it comes from.",
      "type": "Skill",
      "level": "Intermediate",
@@ -3966,7 +4680,8 @@
      ],
      "storage_key": "agents-trainer-v1"
     }
-   ]
+   ],
+   "hub": "https://pilillo.github.io/agentic-tutorial/"
   }
  ]
 }
