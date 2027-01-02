@@ -3944,6 +3944,172 @@
      ]
     },
     {
+     "id": "rag-engineering-vector-security",
+     "title": "RAG Engineering & Vector Security",
+     "summary": "Build a search that finds the right text and respects access rights: chunking, embeddings, hybrid search, reranking, GraphRAG, permissions, tenant separation and evaluation.",
+     "type": "Skill",
+     "level": "Intermediate",
+     "vendor": "Open source",
+     "topics": [
+      "LLMs & GenAI",
+      "Data Engineering"
+     ],
+     "roles": [
+      "AI Engineer",
+      "Data Engineer"
+     ],
+     "exams": [
+      {
+       "name": "Mixed exam",
+       "full": "",
+       "questions": 30,
+       "minutes": 40
+      }
+     ],
+     "url": "https://pilillo.github.io/llm-courses/rag/",
+     "source": "https://github.com/pilillo/llm-courses/tree/HEAD/rag",
+     "repo": "llm-courses",
+     "storage_key": "llm-rag-trainer-v1",
+     "lessons": 22,
+     "questions": 194,
+     "syllabus": [
+      {
+       "name": "Preparing the data",
+       "weight": 26,
+       "lessons": [
+        {
+         "id": "basics",
+         "title": "How RAG works, and when to skip it",
+         "minutes": 4
+        },
+        {
+         "id": "parse",
+         "title": "Parsing documents",
+         "minutes": 5
+        },
+        {
+         "id": "chunking",
+         "title": "Chunking",
+         "minutes": 5
+        },
+        {
+         "id": "context",
+         "title": "Chunks that make sense alone",
+         "minutes": 5
+        },
+        {
+         "id": "fresh",
+         "title": "Keeping the index fresh",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Finding the right text",
+       "weight": 34,
+       "lessons": [
+        {
+         "id": "embeddings",
+         "title": "Embeddings",
+         "minutes": 5
+        },
+        {
+         "id": "model",
+         "title": "Choosing and changing a model",
+         "minutes": 5
+        },
+        {
+         "id": "indexes",
+         "title": "Vector indexes",
+         "minutes": 5
+        },
+        {
+         "id": "database",
+         "title": "Choosing a vector database",
+         "minutes": 5
+        },
+        {
+         "id": "hybrid",
+         "title": "BM25 and hybrid search",
+         "minutes": 5
+        },
+        {
+         "id": "rerank",
+         "title": "Reranking",
+         "minutes": 5
+        },
+        {
+         "id": "filters",
+         "title": "Metadata filters",
+         "minutes": 5
+        },
+        {
+         "id": "graphrag",
+         "title": "GraphRAG",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Securing retrieval",
+       "weight": 27,
+       "lessons": [
+        {
+         "id": "threats",
+         "title": "The threat map",
+         "minutes": 5
+        },
+        {
+         "id": "permissions",
+         "title": "Document-level permissions",
+         "minutes": 5
+        },
+        {
+         "id": "changes",
+         "title": "When permissions change",
+         "minutes": 5
+        },
+        {
+         "id": "tenants",
+         "title": "Separating tenants",
+         "minutes": 5
+        },
+        {
+         "id": "leaks",
+         "title": "Stopping cross-tenant leaks",
+         "minutes": 5
+        },
+        {
+         "id": "vectors",
+         "title": "Vectors are data too",
+         "minutes": 5
+        }
+       ]
+      },
+      {
+       "name": "Answering and measuring",
+       "weight": 13,
+       "lessons": [
+        {
+         "id": "answers",
+         "title": "From chunks to an answer",
+         "minutes": 5
+        },
+        {
+         "id": "retrieval",
+         "title": "Measuring retrieval",
+         "minutes": 5
+        },
+        {
+         "id": "fault",
+         "title": "Measuring answers and finding the fault",
+         "minutes": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
      "title": "LLM Tuning Playground",
      "summary": "Fine-tune small models from YAML configs, on a CUDA GPU, Apple Silicon or a plain CPU.",
      "type": "Hands-on",

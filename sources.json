@@ -274,6 +274,16 @@
           "vendor": "Open source",
           "topics": ["Agents", "Governance & Security"],
           "roles": ["AI Security", "AI Engineer"]
+        },
+        "llm-courses/rag": {
+          "id": "rag-engineering-vector-security",
+          "title": "RAG Engineering & Vector Security",
+          "summary": "Build a search that finds the right text and respects access rights: chunking, embeddings, hybrid search, reranking, GraphRAG, permissions, tenant separation and evaluation.",
+          "type": "Skill",
+          "level": "Intermediate",
+          "vendor": "Open source",
+          "topics": ["LLMs & GenAI", "Data Engineering"],
+          "roles": ["AI Engineer", "Data Engineer"]
         }
       },
       "declared": [
@@ -415,7 +425,7 @@
     },
     {
       "role": "AI Engineer",
-      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/llm-serving", "agents/how-agents-work", "agents/cloud-agents", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
+      "steps": ["pytorch/pytorch", "llm/llm-fine-tuning", "llm/llm-evaluation", "llm/rag-engineering-vector-security", "llm/llm-serving", "agents/how-agents-work", "agents/cloud-agents", "llm/ai-guardrails", "agents/production", "databricks/genai-engineer-associate", "databricks/context-engineer-associate"]
     },
     {
       "role": "AI Security Engineer",
